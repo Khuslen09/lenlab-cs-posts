@@ -1,0 +1,29 @@
+🇰🇷 6주차 개념 6개, 다 기억나요?
+⠀
+이번 주에 배운 6개 개념(이진 탐색, 컴파일 과정, TCP vs UDP, 손실 함수, 배열과 포인터, 그래픽스 파이프라인)을
+한 장 치트시트와 퀴즈 5문제로 복습해요.
+⠀
+👉 제일 헷갈리는 것: 선언만 하고 정의 안 한 함수는 컴파일은 통과하고, undefined reference는 링크 단계에서 나요!
+⠀
+⠀
+🇺🇸 Week 6 review — do you still remember all 6 concepts?
+⠀
+This week's 6 concepts (binary search, the compilation process, TCP vs UDP, loss functions, arrays and pointers, the graphics pipeline)
+in one cheat sheet and 5 quiz questions.
+⠀
+👉 Most confused: a function that is declared but never defined passes compilation — undefined reference comes from the linker!
+⠀
+⠀
+🇲🇳 6-р долоо хоногийн 6 ойлголтоо санаж байна уу?
+⠀
+Энэ долоо хоногийн 6 ойлголт (хоёртын хайлт, хөрвүүлэлтийн үе шат, TCP ба UDP, алдагдлын функц, массив ба заагч, графикийн дамжлага)-ыг
+нэг товч тойм болон 5 асуултаар давтъя.
+⠀
+👉 Хамгийн их андуурдаг: зарласан ч тодорхойлоогүй функц хөрвүүлэлтийг давдаг — undefined reference алдаа холбох үед гардаг!
+⠀
+⠀
+✅ 어제 퀴즈 정답: X — 정점마다 도는 건 정점 셰이더이고, 프래그먼트 셰이더는 프래그먼트마다 실행돼요.
+💬 몇 문제 맞혔는지 댓글로! · How many did you get? · Хэдийг нь зөв хариулсан бэ?
+🔖 저장해두고 시험 전에 다시 보기
+⠀
+#CSlenlab #컴공lenlab #개발공부lenlab #WEEKLYlenlab #Week6lenlab
