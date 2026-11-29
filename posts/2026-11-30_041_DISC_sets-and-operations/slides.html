@@ -1,0 +1,114 @@
+<!-- #041 DISC · Sets & Set Operations — body only; build.py wraps it with templates/card-template.html -->
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · DISC</div><div class="meta">#041 · 2026.11.30</div></header>
+  <main class="center">
+    <div><div class="lang">EN</div><div style="font-family:JBM;font-weight:700;font-size:64px;line-height:1.15">Sets <span class="blue">&amp;</span> Set Operations</div></div>
+    <div><div class="lang">KO</div><div style="font-size:84px;font-weight:800;line-height:1.22;letter-spacing:-.03em"><span class="blue">합집합</span>·<span class="cyan">교집합</span>·차집합,<br>바로 그릴 수 있어?</div></div>
+    <div><div class="lang">MN</div><div style="font-size:40px;line-height:1.4;color:var(--mute)">Нэгдэл, огтлолцол, ялгавар —<br>шууд зурж чадах уу?</div></div>
+  </main>
+  <footer><div class="handle">01 / 06</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · DISC</div><div class="meta">02 / 06</div></header>
+  <main>
+    <div><div style="font-size:60px;font-weight:800;letter-spacing:-.03em">한 줄 정의</div><div class="en" style="margin-top:6px">Definition · Тодорхойлолт</div></div>
+    <div class="panel" style="border-left:6px solid var(--blue)">
+      <div class="mono blue" style="font-size:26px;font-weight:700;letter-spacing:.12em;margin-bottom:12px">SET · 집합 · ОЛОНЛОГ</div>
+      <div style="font-size:36px;line-height:1.5;margin-bottom:12px">서로 다른 원소들의 모임. <b class="blue">순서도 중복도 없음</b></div>
+      <div class="mono" style="font-size:30px;margin-bottom:2px">{1, 2, 3} = {3, 1, 2} = {1, 1, 2, 3}</div>
+      <div class="en">A collection of distinct elements — no order, no duplicates.</div>
+      <div class="mn">Давхардалгүй элементүүдийн цуглуулга — дараалал, давхардал байхгүй.</div>
+    </div>
+    <div class="panel" style="border-left:6px solid var(--cyan)">
+      <div class="mono cyan" style="font-size:26px;font-weight:700;letter-spacing:.12em;margin-bottom:12px">OPERATIONS · 집합 연산 · ҮЙЛДЭЛ</div>
+      <div style="font-size:36px;line-height:1.5;margin-bottom:12px">두 집합으로 새 집합 만들기<br><span class="mono">A∪B</span> 합 · <span class="mono">A∩B</span> 교 · <span class="mono">A−B</span> 차 · <span class="mono">Aᶜ</span> 여</div>
+      <div class="en">Union · Intersection · Difference · Complement</div>
+      <div class="mn">Нэгдэл · Огтлолцол · Ялгавар · Гүйцээлт</div>
+    </div>
+    <div style="margin-top:auto">
+      <div style="font-size:34px;font-weight:700">집합에서 중요한 건 단 하나: <span class="blue">x ∈ A</span> 인가?</div>
+      <div class="en" style="margin-top:6px">All that matters: is x an element of A?</div>
+    </div>
+  </main>
+  <footer><div class="handle">#041</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · DISC</div><div class="meta">03 / 06</div></header>
+  <main style="gap:24px">
+    <div>
+      <div style="font-size:56px;font-weight:800;letter-spacing:-.03em;line-height:1.25"><span class="blue">벤 다이어그램</span>으로 보기</div>
+      <div class="en" style="margin-top:8px">A = {1, 2, 3, 4} · B = {3, 4, 5}</div>
+      <div class="mn">Венн диаграмаар харах</div>
+    </div>
+    <div style="position:relative;height:380px">
+      <div style="position:absolute;left:110px;top:10px;width:440px;height:360px;border:4px solid var(--blue);border-radius:50%;background:rgba(9,132,227,.08)"></div>
+      <div style="position:absolute;left:390px;top:10px;width:440px;height:360px;border:4px solid var(--cyan);border-radius:50%"></div>
+      <div class="mono blue" style="position:absolute;left:52px;top:155px;font-size:44px;font-weight:800">A</div>
+      <div class="mono cyan" style="position:absolute;left:850px;top:155px;font-size:44px;font-weight:800">B</div>
+      <div class="mono" style="position:absolute;left:210px;top:150px;font-size:48px;font-weight:700">1&nbsp; 2</div>
+      <div class="mono" style="position:absolute;left:420px;top:150px;font-size:48px;font-weight:700">3&nbsp; 4</div>
+      <div class="mono" style="position:absolute;left:670px;top:150px;font-size:48px;font-weight:700">5</div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+      <div class="panel" style="padding:20px 26px;border-radius:18px"><div class="mono" style="font-size:28px;font-weight:700">A∪B = {1,2,3,4,5}</div><div style="font-size:24px;color:var(--mute);margin-top:4px">합집합 · 둘 중 하나라도</div></div>
+      <div class="panel" style="padding:20px 26px;border-radius:18px"><div class="mono cyan" style="font-size:28px;font-weight:700">A∩B = {3,4}</div><div style="font-size:24px;color:var(--mute);margin-top:4px">교집합 · 겹치는 부분</div></div>
+      <div class="panel" style="padding:20px 26px;border-radius:18px"><div class="mono" style="font-size:28px;font-weight:700">A−B = {1,2}</div><div style="font-size:24px;color:var(--mute);margin-top:4px">차집합 · A에만</div></div>
+      <div class="panel" style="padding:20px 26px;border-radius:18px"><div class="mono" style="font-size:28px;font-weight:700">B−A = {5}</div><div style="font-size:24px;color:var(--mute);margin-top:4px">차집합 · B에만</div></div>
+    </div>
+    <div style="font-size:25px;text-align:center;color:var(--mute)">Union · Intersection · Difference — Нэгдэл · Огтлолцол · Ялгавар</div>
+  </main>
+  <footer><div class="handle">#041</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · DISC</div><div class="meta">04 / 06</div></header>
+  <main>
+    <div><div style="font-size:56px;font-weight:800;letter-spacing:-.03em">Python set으로 연산</div><div class="en" style="margin-top:6px">Set operations in Python · Python-д олонлогийн үйлдэл</div></div>
+    <div class="panel" style="background:var(--code);padding:32px 38px">
+<pre class="mono" style="font-size:26px;line-height:1.6;color:var(--white)">A = {1, 2, 3, 4}
+B = {3, 4, 5}
+print(A <span class="blue">|</span> B)   <span class="cyan"># {1, 2, 3, 4, 5}</span>
+print(A <span class="blue">&amp;</span> B)   <span class="cyan"># {3, 4}</span>
+print(A <span class="blue">-</span> B)   <span class="cyan"># {1, 2}</span>
+print(A <span class="blue">^</span> B)   <span class="cyan"># {1, 2, 5}</span>
+print({1, 1, 2} == {2, 1})  <span class="cyan"># True</span></pre>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">①</span> <b>| &amp; - ^</b> = 합 · 교 · 차 · 대칭차</div><div class="mn" style="margin-left:40px">EN: union · intersection · difference · symmetric diff · MN: нэгдэл · огтлолцол · ялгавар · тэгш хэмт ялгавар</div></div>
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">②</span> 중복은 자동 제거, <b>순서는 상관없음</b></div><div class="mn" style="margin-left:40px">EN: duplicates removed, order ignored · MN: давхардал арилна, дараалал хамаагүй</div></div>
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">③</span> 빈 집합은 <b>set()</b> — {}는 빈 dict</div><div class="mn" style="margin-left:40px">EN: empty set is set(), not {} · MN: хоосон олонлог бол set(), {} биш</div></div>
+    </div>
+  </main>
+  <footer><div class="handle">#041</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · DISC</div><div class="meta">05 / 06</div></header>
+  <main style="gap:20px">
+    <div><div style="font-size:56px;font-weight:800;letter-spacing:-.03em">여기서 꼭 헷갈린다</div><div class="en" style="margin-top:6px">Check points · Анхаарах зүйлс</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">01</span>&nbsp; ∈ vs ⊆ <span class="en" style="font-size:24px;font-weight:500">· Element vs Subset</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)"><b class="cyan">1 ∈ {1,2}</b> 원소 · <b>{1} ⊆ {1,2}</b> 부분집합</div><div class="mn" style="font-size:24px">∈ = элемент, ⊆ = дэд олонлог</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">02</span>&nbsp; 공집합 ∅ <span class="en" style="font-size:24px;font-weight:500">· Empty Set</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">∅는 <b>모든 집합의 부분집합</b> · {∅}는 원소가 1개</div><div class="mn" style="font-size:24px">∅ нь бүх олонлогийн дэд олонлог · {∅} нэг элементтэй</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">03</span>&nbsp; 차집합은 순서가 중요 <span class="en" style="font-size:24px;font-weight:500">· Not Commutative</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">A∪B = B∪A 이지만 <b>A−B ≠ B−A</b> (보통)</div><div class="mn" style="font-size:24px">Нэгдэл солигдох хуультай, ялгавар нь үгүй</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">04</span>&nbsp; 드모르간 법칙 <span class="en" style="font-size:24px;font-weight:500">· De Morgan</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)" class="mono">(A∪B)ᶜ = Aᶜ∩Bᶜ · (A∩B)ᶜ = Aᶜ∪Bᶜ</div><div class="mn" style="font-size:24px">Гүйцээлт авахад ∪ ба ∩ сольж бичигдэнэ</div></div>
+  </main>
+  <footer><div class="handle">#041</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · DISC</div><div class="meta">06 / 06</div></header>
+  <main class="center" style="gap:30px">
+    <div class="lang" style="font-size:26px">QUIZ · 4지선다</div>
+    <div style="font-size:56px;font-weight:800;line-height:1.3;letter-spacing:-.03em">A = {1, 2, 3}, B = {2, 3, 4}일 때<br><span class="cyan">|A ∪ B|</span> (원소의 개수)는?</div>
+    <div><div class="en">How many elements are in A ∪ B?</div><div class="mn">A ∪ B хэдэн элементтэй вэ?</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;text-align:left">
+      <div class="panel" style="padding:20px 24px;border-radius:20px"><div class="mono" style="font-size:34px;font-weight:700">① 2</div></div>
+      <div class="panel" style="padding:20px 24px;border-radius:20px"><div class="mono" style="font-size:34px;font-weight:700">② 3</div></div>
+      <div class="panel" style="padding:20px 24px;border-radius:20px"><div class="mono" style="font-size:34px;font-weight:700">③ 4</div></div>
+      <div class="panel" style="padding:20px 24px;border-radius:20px"><div class="mono" style="font-size:34px;font-weight:700">④ 6</div></div>
+    </div>
+    <div><div style="font-size:30px;font-weight:700">💬 댓글로 정답 남기기 · 정답은 내일 스토리</div><div class="mn" style="margin-top:4px">Answer in the comments · Хариултаа коммент дээр үлдээгээрэй</div></div>
+  </main>
+  <footer><div class="handle">🔖 Save · 저장 · Хадгалах</div>{LOGO}</footer>
+</section>

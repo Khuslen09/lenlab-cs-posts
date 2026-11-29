@@ -1,0 +1,29 @@
+🇰🇷 합집합·교집합·차집합, 바로 그릴 수 있어?
+⠀
+집합은 서로 다른 원소들의 모임으로, 순서도 중복도 없어요.
+집합 연산은 두 집합으로 새 집합을 만드는 것 — 합집합(∪), 교집합(∩), 차집합(−), 여집합(ᶜ)이 기본이에요.
+⠀
+👉 ∈는 원소, ⊆는 부분집합! 그리고 A−B와 B−A는 보통 서로 달라요.
+⠀
+⠀
+🇺🇸 Union, intersection, difference — can you draw them right away?
+⠀
+A set is a collection of distinct elements, with no order and no duplicates.
+Set operations build a new set from two sets: union (∪), intersection (∩), difference (−) and complement (ᶜ).
+⠀
+👉 ∈ means element, ⊆ means subset. And A−B is usually not the same as B−A.
+⠀
+⠀
+🇲🇳 Нэгдэл, огтлолцол, ялгавар — шууд зурж чадах уу?
+⠀
+Олонлог бол давхардалгүй элементүүдийн цуглуулга бөгөөд дараалал, давхардал байхгүй.
+Олонлогийн үйлдэл нь хоёр олонлогоос шинэ олонлог үүсгэнэ: нэгдэл (∪), огтлолцол (∩), ялгавар (−), гүйцээлт (ᶜ).
+⠀
+👉 ∈ нь элемент, ⊆ нь дэд олонлог! Мөн A−B ба B−A ихэвчлэн өөр байдаг.
+⠀
+⠀
+✅ 어제 복습 퀴즈 정답: ② ③ O ③ ③ — 선언만 하고 정의 안 한 함수는 컴파일은 통과하고 링크에서 에러가 나요.
+💬 마지막 장 퀴즈 정답은 댓글로! · Answer the quiz in the comments · Хариултаа коммент дээр
+🔖 저장해두고 시험 전에 다시 보기
+⠀
+#CSlenlab #컴공lenlab #개발공부lenlab #DISClenlab #SetTheorylenlab
