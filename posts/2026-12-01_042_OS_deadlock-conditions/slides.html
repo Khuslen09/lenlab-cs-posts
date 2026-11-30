@@ -1,0 +1,113 @@
+<!-- #042 OS · Deadlock: 4 necessary conditions — body only; build.py wraps it with templates/card-template.html -->
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · OS</div><div class="meta">#042 · 2026.12.01</div></header>
+  <main class="center">
+    <div><div class="lang">EN</div><div style="font-family:JBM;font-weight:700;font-size:64px;line-height:1.15">Deadlock: <span class="blue">4</span> Conditions</div></div>
+    <div><div class="lang">KO</div><div style="font-size:84px;font-weight:800;line-height:1.22;letter-spacing:-.03em"><span class="blue">교착상태</span>의 <span class="cyan">4가지 조건</span>,<br>다 말할 수 있어?</div></div>
+    <div><div class="lang">MN</div><div style="font-size:40px;line-height:1.4;color:var(--mute)">Түгжрэл (deadlock) үүсэх 4 нөхцөл —<br>бүгдийг нь хэлж чадах уу?</div></div>
+  </main>
+  <footer><div class="handle">01 / 06</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · OS</div><div class="meta">02 / 06</div></header>
+  <main style="gap:22px">
+    <div><div style="font-size:60px;font-weight:800;letter-spacing:-.03em">한 줄 정의</div><div class="en" style="margin-top:6px">Definition · Тодорхойлолт</div></div>
+    <div class="panel" style="border-left:6px solid var(--blue);padding:28px 34px">
+      <div class="mono blue" style="font-size:26px;font-weight:700;letter-spacing:.12em;margin-bottom:10px">DEADLOCK · 교착상태 · ТҮГЖРЭЛ</div>
+      <div style="font-size:34px;line-height:1.45;margin-bottom:10px">둘 이상의 프로세스가 <b class="blue">서로 상대의 자원</b>을 기다리며 영원히 멈춘 상태</div>
+      <div class="en">Processes wait forever for resources held by each other.</div>
+      <div class="mn">Процессууд бие биеийн нөөцийг хүлээж, мөнхөд зогсох байдал.</div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+      <div class="panel" style="padding:20px 24px;border-radius:18px"><div style="font-size:30px;font-weight:700"><span class="cyan mono">①</span> 상호 배제</div><div class="mono" style="font-size:22px;color:var(--mute)">Mutual Exclusion</div><div style="font-size:24px;margin-top:6px">자원은 한 번에 하나만 사용</div><div class="mn" style="font-size:22px">Харилцан үгүйсгэл</div></div>
+      <div class="panel" style="padding:20px 24px;border-radius:18px"><div style="font-size:30px;font-weight:700"><span class="cyan mono">②</span> 점유 대기</div><div class="mono" style="font-size:22px;color:var(--mute)">Hold and Wait</div><div style="font-size:24px;margin-top:6px">쥔 채로 다른 자원을 기다림</div><div class="mn" style="font-size:22px">Барьж байгаад хүлээх</div></div>
+      <div class="panel" style="padding:20px 24px;border-radius:18px"><div style="font-size:30px;font-weight:700"><span class="cyan mono">③</span> 비선점</div><div class="mono" style="font-size:22px;color:var(--mute)">No Preemption</div><div style="font-size:24px;margin-top:6px">남의 자원을 강제로 못 뺏음</div><div class="mn" style="font-size:22px">Хүчээр булааж болохгүй</div></div>
+      <div class="panel" style="padding:20px 24px;border-radius:18px"><div style="font-size:30px;font-weight:700"><span class="cyan mono">④</span> 순환 대기</div><div class="mono" style="font-size:22px;color:var(--mute)">Circular Wait</div><div style="font-size:24px;margin-top:6px">기다림이 원(cycle)을 이룸</div><div class="mn" style="font-size:22px">Тойрог хүлээлт</div></div>
+    </div>
+    <div style="margin-top:auto">
+      <div style="font-size:34px;font-weight:700">4가지가 <span class="blue">동시에</span> 성립해야 발생</div>
+      <div class="en" style="margin-top:6px">All four must hold at the same time · Дөрвүүлээ зэрэг биелэх ёстой</div>
+    </div>
+  </main>
+  <footer><div class="handle">#042</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · OS</div><div class="meta">03 / 06</div></header>
+  <main style="gap:26px">
+    <div>
+      <div style="font-size:56px;font-weight:800;letter-spacing:-.03em;line-height:1.25">서로 기다리는 <span class="cyan">원</span>이 생기면 끝</div>
+      <div class="en" style="margin-top:8px">A cycle of waiting = deadlock</div>
+      <div class="mn">Хүлээлтийн тойрог үүсвэл түгжрэл</div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;align-items:center;text-align:center">
+      <div style="border:3px solid var(--blue);border-radius:24px;padding:26px 10px;background:rgba(9,132,227,.07)"><div class="mono blue" style="font-size:44px;font-weight:700">P1</div><div style="font-size:22px;color:var(--mute)">프로세스</div></div>
+      <div><div style="font-size:54px">→</div><div style="font-size:24px">요청 · Request</div></div>
+      <div class="panel" style="padding:26px 10px;border-radius:24px"><div class="mono" style="font-size:44px;font-weight:700">R2</div><div style="font-size:22px;color:var(--mute)">자원</div></div>
+      <div><div style="font-size:54px">↑</div><div style="font-size:24px">점유 · Held</div></div>
+      <div style="border:2px dashed var(--cyan);border-radius:50%;width:170px;height:170px;margin:0 auto;display:flex;align-items:center;justify-content:center;flex-direction:column"><div class="cyan" style="font-size:52px">⟳</div><div class="cyan" style="font-size:22px;font-weight:700">순환 대기</div></div>
+      <div><div style="font-size:54px">↓</div><div style="font-size:24px">점유 · Held</div></div>
+      <div class="panel" style="padding:26px 10px;border-radius:24px"><div class="mono" style="font-size:44px;font-weight:700">R1</div><div style="font-size:22px;color:var(--mute)">자원</div></div>
+      <div><div style="font-size:54px">←</div><div style="font-size:24px">요청 · Request</div></div>
+      <div style="border:3px solid var(--blue);border-radius:24px;padding:26px 10px;background:rgba(9,132,227,.07)"><div class="mono blue" style="font-size:44px;font-weight:700">P2</div><div style="font-size:22px;color:var(--mute)">프로세스</div></div>
+    </div>
+    <div class="panel" style="padding:24px 30px">
+      <div style="font-size:30px;line-height:1.5">P1은 <b>R1</b>을 쥐고 R2를 기다림<br>P2는 <b>R2</b>를 쥐고 R1을 기다림 → 둘 다 영원히 대기</div>
+      <div class="mn" style="font-size:24px;margin-top:6px">EN: Each holds one and waits for the other · MN: Тус бүр нэгийг барьж, нөгөөг хүлээнэ</div>
+    </div>
+  </main>
+  <footer><div class="handle">#042</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · OS</div><div class="meta">04 / 06</div></header>
+  <main>
+    <div><div style="font-size:56px;font-weight:800;letter-spacing:-.03em">Python으로 교착상태 재현</div><div class="en" style="margin-top:6px">Deadlock in Python · Python-д түгжрэл</div></div>
+    <div class="panel" style="background:var(--code);padding:32px 38px">
+<pre class="mono" style="font-size:26px;line-height:1.6;color:var(--white)"><span class="blue">import</span> threading, time
+a, b = threading.Lock(), threading.Lock()
+<span class="blue">def</span> t1():
+    <span class="blue">with</span> a:
+        time.sleep(<span class="cyan">0.1</span>)
+        <span class="blue">with</span> b: print(<span class="cyan">"t1 done"</span>)
+<span class="blue">def</span> t2():
+    <span class="blue">with</span> b:   <span style="color:var(--dim)"># 반대 순서 · reverse order</span>
+        time.sleep(<span class="cyan">0.1</span>)
+        <span class="blue">with</span> a: print(<span class="cyan">"t2 done"</span>)</pre>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">①</span> 두 스레드로 실행하면 t1은 a, t2는 b를 쥐고 서로 대기</div><div class="mn" style="margin-left:40px">EN: Each thread holds one lock · MN: Урсгал бүр нэг lock барина</div></div>
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">②</span> 아무것도 출력되지 않고 <b>영원히 멈춤</b></div><div class="mn" style="margin-left:40px">EN: Prints nothing, hangs forever · MN: Юу ч хэвлэхгүй, зогсоно</div></div>
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">③</span> 해결: 둘 다 <b>a → b 같은 순서</b>로 잠그면 순환 대기가 깨짐</div><div class="mn" style="margin-left:40px">EN: Same lock order breaks the cycle · MN: Ижил дарааллаар түгжвэл тойрог эвдэрнэ</div></div>
+    </div>
+  </main>
+  <footer><div class="handle">#042</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · OS</div><div class="meta">05 / 06</div></header>
+  <main style="gap:20px">
+    <div><div style="font-size:56px;font-weight:800;letter-spacing:-.03em">여기서 꼭 헷갈린다</div><div class="en" style="margin-top:6px">Check points · Анхаарах зүйлс</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">01</span>&nbsp; OR가 아니라 AND <span class="en" style="font-size:24px;font-weight:500">· All Four</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">4개 <b>모두</b> 성립해야 발생 → <b class="cyan">하나만 깨도</b> 예방</div><div class="mn" style="font-size:24px">Дөрвүүлээ биелэх ёстой → нэгийг эвдэхэд хангалттай</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">02</span>&nbsp; 예방 vs 회피 <span class="en" style="font-size:24px;font-weight:500">· Prevention vs Avoidance</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">예방 = 조건 하나 제거 / 회피 = <b>은행원 알고리즘</b>으로 안전 상태 유지</div><div class="mn" style="font-size:24px">Урьдчилан сэргийлэх ≠ Банкирын алгоритмаар зайлсхийх</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">03</span>&nbsp; 교착상태 ≠ 기아 <span class="en" style="font-size:24px;font-weight:500">· Starvation</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">기아는 다른 작업은 진행, <b>한 프로세스만</b> 계속 밀리는 것</div><div class="mn" style="font-size:24px">Өлсгөлөн: бусад нь ажиллана, нэг нь л хойшлогдоно</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">04</span>&nbsp; 처리 방법 4가지 <span class="en" style="font-size:24px;font-weight:500">· Handling</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">예방 · 회피 · <b>탐지 후 회복</b> · 무시 (타조 알고리즘)</div><div class="mn" style="font-size:24px">Сэргийлэх · Зайлсхийх · Илрүүлж сэргээх · Үл тоох</div></div>
+  </main>
+  <footer><div class="handle">#042</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · OS</div><div class="meta">06 / 06</div></header>
+  <main class="center" style="gap:30px">
+    <div class="lang" style="font-size:26px">QUIZ · O / X</div>
+    <div style="font-size:60px;font-weight:800;line-height:1.3;letter-spacing:-.03em">교착상태는 4가지 조건 중<br><span class="cyan">하나만</span> 성립해도 발생한다.</div>
+    <div><div class="en">A deadlock occurs if just one of the four conditions holds.</div><div class="mn">4 нөхцлийн аль нэг нь л биелэхэд түгжрэл үүснэ.</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:10px">
+      <div style="border:3px solid var(--blue);border-radius:28px;height:200px;display:flex;align-items:center;justify-content:center;font-size:130px;font-weight:800;color:var(--blue)">O</div>
+      <div style="border:3px solid var(--cyan);border-radius:28px;height:200px;display:flex;align-items:center;justify-content:center;font-size:130px;font-weight:800;color:var(--cyan)">X</div>
+    </div>
+    <div><div style="font-size:30px;font-weight:700">💬 댓글로 정답 남기기 · 정답은 내일 스토리</div><div class="mn" style="margin-top:4px">Answer in the comments · Хариултаа коммент дээр үлдээгээрэй</div></div>
+  </main>
+  <footer><div class="handle">🔖 Save · 저장 · Хадгалах</div>{LOGO}</footer>
+</section>

@@ -1,0 +1,29 @@
+🇰🇷 교착상태의 4가지 조건, 다 말할 수 있어?
+⠀
+교착상태(데드락)는 둘 이상의 프로세스가 서로 상대가 가진 자원을 기다리며 영원히 멈춘 상태예요.
+상호 배제, 점유 대기, 비선점, 순환 대기 — 이 4가지가 동시에 성립해야 발생해요.
+⠀
+👉 4가지가 모두 필요하니까, 하나만 깨도 교착상태를 예방할 수 있어요!
+⠀
+⠀
+🇺🇸 Deadlock — can you name all four conditions?
+⠀
+A deadlock is when two or more processes wait forever for resources held by each other.
+It needs mutual exclusion, hold and wait, no preemption and circular wait — all at the same time.
+⠀
+👉 Since all four are required, breaking just one of them prevents deadlock.
+⠀
+⠀
+🇲🇳 Түгжрэл (deadlock) үүсэх 4 нөхцөл — бүгдийг нь хэлж чадах уу?
+⠀
+Түгжрэл бол хоёр ба түүнээс дээш процесс бие биеийн барьж буй нөөцийг хүлээж, мөнхөд зогсох байдал.
+Харилцан үгүйсгэл, барьж байгаад хүлээх, булаалтгүй байдал, тойрог хүлээлт — дөрвүүлээ зэрэг биелэх ёстой.
+⠀
+👉 Дөрвүүлээ шаардлагатай тул аль нэгийг нь эвдэхэд л түгжрэлээс сэргийлж болно.
+⠀
+⠀
+✅ 어제 퀴즈 정답: ③ 4 — A ∪ B = {1, 2, 3, 4}, 겹치는 2와 3은 한 번만 세요.
+💬 마지막 장 퀴즈 정답은 댓글로! · Answer the quiz in the comments · Хариултаа коммент дээр
+🔖 저장해두고 시험 전에 다시 보기
+⠀
+#CSlenlab #컴공lenlab #개발공부lenlab #OSlenlab #Deadlocklenlab
