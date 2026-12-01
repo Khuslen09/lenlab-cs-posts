@@ -1,0 +1,109 @@
+<!-- #043 COMM · Modulation (AM · FM · PM) — body only; build.py wraps it with templates/card-template.html -->
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · COMM</div><div class="meta">#043 · 2026.12.02</div></header>
+  <main class="center">
+    <div><div class="lang">EN</div><div style="font-family:JBM;font-weight:700;font-size:64px;line-height:1.15">Modulation<br><span class="blue">AM · FM · PM</span></div></div>
+    <div><div class="lang">KO</div><div style="font-size:84px;font-weight:800;line-height:1.22;letter-spacing:-.03em"><span class="blue">변조</span> AM·FM·PM,<br>무엇을 <span class="cyan">바꾸는</span> 걸까?</div></div>
+    <div><div class="lang">MN</div><div style="font-size:40px;line-height:1.4;color:var(--mute)">Модуляц AM·FM·PM —<br>яг юуг нь өөрчилдөг вэ?</div></div>
+  </main>
+  <footer><div class="handle">01 / 06</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · COMM</div><div class="meta">02 / 06</div></header>
+  <main>
+    <div><div style="font-size:60px;font-weight:800;letter-spacing:-.03em">한 줄 정의</div><div class="en" style="margin-top:6px">Definition · Тодорхойлолт</div></div>
+    <div class="panel" style="border-left:6px solid var(--blue)">
+      <div class="mono blue" style="font-size:26px;font-weight:700;letter-spacing:.12em;margin-bottom:12px">MODULATION · 변조 · МОДУЛЯЦ</div>
+      <div style="font-size:36px;line-height:1.5;margin-bottom:12px">보낼 정보를 고주파 <b class="blue">반송파(carrier)</b>에 실어 보내는 과정</div>
+      <div class="en">Putting information onto a high-frequency carrier wave.</div>
+      <div class="mn">Мэдээллийг өндөр давтамжтай зөөгч долгионд суулгаж дамжуулах.</div>
+    </div>
+    <div class="panel" style="border-left:6px solid var(--cyan)">
+      <div class="mono cyan" style="font-size:26px;font-weight:700;letter-spacing:.12em;margin-bottom:12px">CARRIER · 반송파 · ЗӨӨГЧ ДОЛГИОН</div>
+      <div class="mono" style="font-size:36px;font-weight:700;margin-bottom:12px">s(t) = <span class="cyan">A</span>·sin(2π<span class="cyan">f</span>t + <span class="cyan">φ</span>)</div>
+      <div style="font-size:32px;line-height:1.5;margin-bottom:10px">진폭 A · 주파수 f · 위상 φ 중 하나를 정보에 따라 바꿈</div>
+      <div class="en">Change the amplitude, frequency or phase.</div>
+      <div class="mn">Далайц, давтамж эсвэл фазыг өөрчилнө.</div>
+    </div>
+    <div style="margin-top:auto">
+      <div style="font-size:34px;font-weight:700">AM = <span class="blue">진폭</span> · FM = 주파수 · PM = 위상</div>
+      <div class="en" style="margin-top:6px">Amplitude · Frequency · Phase Modulation</div>
+    </div>
+  </main>
+  <footer><div class="handle">#043</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · COMM</div><div class="meta">03 / 06</div></header>
+  <main style="gap:22px">
+    <div>
+      <div style="font-size:56px;font-weight:800;letter-spacing:-.03em;line-height:1.25"><span class="blue">반송파</span> = 트럭 · <span class="cyan">정보</span> = 짐</div>
+      <div class="en" style="margin-top:8px">Carrier = truck · Information = cargo</div>
+      <div class="mn">Зөөгч долгион = ачааны машин · Мэдээлэл = ачаа</div>
+    </div>
+    <div class="panel" style="padding:24px 30px;display:flex;flex-direction:column;gap:12px">
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);text-align:center" class="mono"><div style="font-size:34px;font-weight:700">1</div><div style="font-size:34px;font-weight:700">0</div><div style="font-size:34px;font-weight:700">1</div><div style="font-size:34px;font-weight:700">0</div></div>
+      <div><div style="font-size:26px;font-weight:700;margin-bottom:4px"><span class="mono" style="color:#0984E3">AM</span> <span style="color:var(--mute);font-weight:500">진폭이 크게 / 작게 · Amplitude</span></div>
+      <svg width="860" height="110" viewBox="-10 0 860 110"><line x1="0" y1="55" x2="840" y2="55" stroke="rgba(245,246,250,.15)" stroke-width="2" stroke-dasharray="6 8"/><g stroke="rgba(245,246,250,.18)" stroke-width="2"><line x1="210" y1="0" x2="210" y2="110"/><line x1="420" y1="0" x2="420" y2="110"/><line x1="630" y1="0" x2="630" y2="110"/></g><polyline fill="none" stroke="#0984E3" stroke-width="5" stroke-linejoin="round" points="0,55 3,42 6,30 9,20 12,13 15,8 18,7 21,9 24,15 27,23 30,34 33,46 36,59 39,72 42,83 45,93 48,99 51,103 54,103 57,99 60,93 63,83 66,72 69,59 72,46 75,34 78,23 81,15 84,9 87,7 90,8 93,13 96,20 99,30 102,42 105,55 108,68 111,80 114,90 117,97 120,102 123,103 126,101 129,95 132,87 135,76 138,64 141,51 144,38 147,27 150,17 153,11 156,7 159,7 162,11 165,17 168,27 171,38 174,51 177,64 180,76 183,87 186,95 189,101 192,103 195,102 198,97 201,90 204,80 207,68 210,55 213,51 216,48 219,45 222,43 225,41 228,41 231,42 234,43 237,46 240,49 243,53 246,56 249,60 252,63 255,66 258,68 261,69 264,69 267,68 270,66 273,63 276,60 279,56 282,53 285,49 288,46 291,43 294,42 297,41 300,41 303,43 306,45 309,48 312,51 315,55 318,59 321,62 324,65 327,67 330,69 333,69 336,68 339,67 342,64 345,61 348,57 351,54 354,50 357,47 360,44 363,42 366,41 369,41 372,42 375,44 378,47 381,50 384,54 387,57 390,61 393,64 396,67 399,68 402,69 405,69 408,67 411,65 414,62 417,59 420,55 423,42 426,30 429,20 432,13 435,8 438,7 441,9 444,15 447,23 450,34 453,46 456,59 459,72 462,83 465,93 468,99 471,103 474,103 477,99 480,93 483,83 486,72 489,59 492,46 495,34 498,23 501,15 504,9 507,7 510,8 513,13 516,20 519,30 522,42 525,55 528,68 531,80 534,90 537,97 540,102 543,103 546,101 549,95 552,87 555,76 558,64 561,51 564,38 567,27 570,17 573,11 576,7 579,7 582,11 585,17 588,27 591,38 594,51 597,64 600,76 603,87 606,95 609,101 612,103 615,102 618,97 621,90 624,80 627,68 630,55 633,51 636,48 639,45 642,43 645,41 648,41 651,42 654,43 657,46 660,49 663,53 666,56 669,60 672,63 675,66 678,68 681,69 684,69 687,68 690,66 693,63 696,60 699,56 702,53 705,49 708,46 711,43 714,42 717,41 720,41 723,43 726,45 729,48 732,51 735,55 738,59 741,62 744,65 747,67 750,69 753,69 756,68 759,67 762,64 765,61 768,57 771,54 774,50 777,47 780,44 783,42 786,41 789,41 792,42 795,44 798,47 801,50 804,54 807,57 810,61 813,64 816,67 819,68 822,69 825,69 828,67 831,65 834,62 837,59 840,55"/></svg></div>
+      <div><div style="font-size:26px;font-weight:700;margin-bottom:4px"><span class="mono" style="color:#F5F6FA">FM</span> <span style="color:var(--mute);font-weight:500">촘촘하게 / 듬성듬성 · Frequency</span></div>
+      <svg width="860" height="110" viewBox="-10 0 860 110"><line x1="0" y1="55" x2="840" y2="55" stroke="rgba(245,246,250,.15)" stroke-width="2" stroke-dasharray="6 8"/><g stroke="rgba(245,246,250,.18)" stroke-width="2"><line x1="210" y1="0" x2="210" y2="110"/><line x1="420" y1="0" x2="420" y2="110"/><line x1="630" y1="0" x2="630" y2="110"/></g><polyline fill="none" stroke="#F5F6FA" stroke-width="5" stroke-linejoin="round" points="0,55 3,34 6,17 9,8 12,8 15,17 18,34 21,55 24,76 27,93 30,102 33,102 36,93 39,76 42,55 45,34 48,17 51,8 54,8 57,17 60,34 63,55 66,76 69,93 72,102 75,102 78,93 81,76 84,55 87,34 90,17 93,8 96,8 99,17 102,34 105,55 108,76 111,93 114,102 117,102 120,93 123,76 126,55 129,34 132,17 135,8 138,8 141,17 144,34 147,55 150,76 153,93 156,102 159,102 162,93 165,76 168,55 171,34 174,17 177,8 180,8 183,17 186,34 189,55 192,76 195,93 198,102 201,102 204,93 207,76 210,55 213,46 216,38 219,30 222,23 225,17 228,13 231,9 234,7 237,7 240,8 243,11 246,15 249,20 252,27 255,34 258,42 261,51 264,59 267,68 270,76 273,83 276,90 279,95 282,99 285,102 288,103 291,103 294,101 297,97 300,93 303,87 306,80 309,72 312,64 315,55 318,46 321,38 324,30 327,23 330,17 333,13 336,9 339,7 342,7 345,8 348,11 351,15 354,20 357,27 360,34 363,42 366,51 369,59 372,68 375,76 378,83 381,90 384,95 387,99 390,102 393,103 396,103 399,101 402,97 405,93 408,87 411,80 414,72 417,64 420,55 423,34 426,17 429,8 432,8 435,17 438,34 441,55 444,76 447,93 450,102 453,102 456,93 459,76 462,55 465,34 468,17 471,8 474,8 477,17 480,34 483,55 486,76 489,93 492,102 495,102 498,93 501,76 504,55 507,34 510,17 513,8 516,8 519,17 522,34 525,55 528,76 531,93 534,102 537,102 540,93 543,76 546,55 549,34 552,17 555,8 558,8 561,17 564,34 567,55 570,76 573,93 576,102 579,102 582,93 585,76 588,55 591,34 594,17 597,8 600,8 603,17 606,34 609,55 612,76 615,93 618,102 621,102 624,93 627,76 630,55 633,46 636,38 639,30 642,23 645,17 648,13 651,9 654,7 657,7 660,8 663,11 666,15 669,20 672,27 675,34 678,42 681,51 684,59 687,68 690,76 693,83 696,90 699,95 702,99 705,102 708,103 711,103 714,101 717,97 720,93 723,87 726,80 729,72 732,64 735,55 738,46 741,38 744,30 747,23 750,17 753,13 756,9 759,7 762,7 765,8 768,11 771,15 774,20 777,27 780,34 783,42 786,51 789,59 792,68 795,76 798,83 801,90 804,95 807,99 810,102 813,103 816,103 819,101 822,97 825,93 828,87 831,80 834,72 837,64 840,55"/></svg></div>
+      <div><div style="font-size:26px;font-weight:700;margin-bottom:4px"><span class="mono" style="color:#00CEC9">PM</span> <span style="color:var(--mute);font-weight:500">0에서 파형이 180° 뒤집힘 · Phase</span></div>
+      <svg width="860" height="110" viewBox="-10 0 860 110"><line x1="0" y1="55" x2="840" y2="55" stroke="rgba(245,246,250,.15)" stroke-width="2" stroke-dasharray="6 8"/><g stroke="rgba(245,246,250,.18)" stroke-width="2"><line x1="210" y1="0" x2="210" y2="110"/><line x1="420" y1="0" x2="420" y2="110"/><line x1="630" y1="0" x2="630" y2="110"/></g><polyline fill="none" stroke="#00CEC9" stroke-width="5" stroke-linejoin="round" points="0,55 3,42 6,30 9,20 12,13 15,8 18,7 21,9 24,15 27,23 30,34 33,46 36,59 39,72 42,83 45,93 48,99 51,103 54,103 57,99 60,93 63,83 66,72 69,59 72,46 75,34 78,23 81,15 84,9 87,7 90,8 93,13 96,20 99,30 102,42 105,55 108,68 111,80 114,90 117,97 120,102 123,103 126,101 129,95 132,87 135,76 138,64 141,51 144,38 147,27 150,17 153,11 156,7 159,7 162,11 165,17 168,27 171,38 174,51 177,64 180,76 183,87 186,95 189,101 192,103 195,102 198,97 201,90 204,80 207,68 210,55 213,68 216,80 219,90 222,97 225,102 228,103 231,101 234,95 237,87 240,76 243,64 246,51 249,38 252,27 255,17 258,11 261,7 264,7 267,11 270,17 273,27 276,38 279,51 282,64 285,76 288,87 291,95 294,101 297,103 300,102 303,97 306,90 309,80 312,68 315,55 318,42 321,30 324,20 327,13 330,8 333,7 336,9 339,15 342,23 345,34 348,46 351,59 354,72 357,83 360,93 363,99 366,103 369,103 372,99 375,93 378,83 381,72 384,59 387,46 390,34 393,23 396,15 399,9 402,7 405,8 408,13 411,20 414,30 417,42 420,55 423,42 426,30 429,20 432,13 435,8 438,7 441,9 444,15 447,23 450,34 453,46 456,59 459,72 462,83 465,93 468,99 471,103 474,103 477,99 480,93 483,83 486,72 489,59 492,46 495,34 498,23 501,15 504,9 507,7 510,8 513,13 516,20 519,30 522,42 525,55 528,68 531,80 534,90 537,97 540,102 543,103 546,101 549,95 552,87 555,76 558,64 561,51 564,38 567,27 570,17 573,11 576,7 579,7 582,11 585,17 588,27 591,38 594,51 597,64 600,76 603,87 606,95 609,101 612,103 615,102 618,97 621,90 624,80 627,68 630,55 633,68 636,80 639,90 642,97 645,102 648,103 651,101 654,95 657,87 660,76 663,64 666,51 669,38 672,27 675,17 678,11 681,7 684,7 687,11 690,17 693,27 696,38 699,51 702,64 705,76 708,87 711,95 714,101 717,103 720,102 723,97 726,90 729,80 732,68 735,55 738,42 741,30 744,20 747,13 750,8 753,7 756,9 759,15 762,23 765,34 768,46 771,59 774,72 777,83 780,93 783,99 786,103 789,103 792,99 795,93 798,83 801,72 804,59 807,46 810,34 813,23 816,15 819,9 822,7 825,8 828,13 831,20 834,30 837,42 840,55"/></svg></div>
+    </div>
+    <div style="font-size:26px;text-align:center;color:var(--mute)">▲ 같은 데이터 <b>1 0 1 0</b>을 세 가지 방법으로 싣기<div class="mn" style="font-size:24px">Нэг өгөгдлийг гурван аргаар суулгах</div></div>
+  </main>
+  <footer><div class="handle">#043</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · COMM</div><div class="meta">04 / 06</div></header>
+  <main>
+    <div><div style="font-size:56px;font-weight:800;letter-spacing:-.03em">Python으로 비교하기</div><div class="en" style="margin-top:6px">Comparing in Python · Python-оор харьцуулах</div></div>
+    <div class="panel" style="background:var(--code);padding:32px 38px">
+<pre class="mono" style="font-size:25px;line-height:1.6;color:var(--white)"><span class="blue">import</span> math
+<span class="blue">def</span> s(t, A=<span class="cyan">1</span>, f=<span class="cyan">5</span>, ph=<span class="cyan">0</span>):              <span style="color:var(--dim)"># 반송파</span>
+    <span class="blue">return</span> A * math.sin(<span class="cyan">2</span>*math.pi*f*t + ph)
+m, t = <span class="cyan">1</span>, <span class="cyan">0.05</span>                         <span style="color:var(--dim)"># 보낼 값, 시각</span>
+print(s(t))                            <span style="color:var(--dim)"># 1.0 원래</span>
+print(s(t, A=<span class="cyan">1</span> + <span class="cyan">0.5</span>*m))               <span style="color:var(--dim)"># 1.5 AM</span>
+print(round(s(t, f=<span class="cyan">5</span> + <span class="cyan">2</span>*m), <span class="cyan">2</span>))       <span style="color:var(--dim)"># 0.81 FM</span>
+print(round(s(t, ph=math.pi/<span class="cyan">2</span>*m), <span class="cyan">2</span>))  <span style="color:var(--dim)"># 0.0 PM</span></pre>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">①</span> 같은 반송파 함수, <b>인자 하나만</b> 바꿔 정보를 실음</div><div class="mn" style="margin-left:40px">EN: Change only one parameter · MN: Ганц параметр өөрчилнө</div></div>
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">②</span> AM은 <b>A</b>, FM은 <b>f</b>, PM은 <b>φ</b>를 m에 따라</div><div class="mn" style="margin-left:40px">EN: AM→A, FM→f, PM→φ · MN: AM→A, FM→f, PM→φ</div></div>
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">③</span> 받는 쪽은 바뀐 값을 읽어 원래 정보로 <b>복조</b></div><div class="mn" style="margin-left:40px">EN: Demodulation · MN: Демодуляц — эх мэдээллийг сэргээнэ</div></div>
+    </div>
+  </main>
+  <footer><div class="handle">#043</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · COMM</div><div class="meta">05 / 06</div></header>
+  <main style="gap:20px">
+    <div><div style="font-size:56px;font-weight:800;letter-spacing:-.03em">여기서 꼭 헷갈린다</div><div class="en" style="margin-top:6px">Check points · Анхаарах зүйлс</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">01</span>&nbsp; 잡음엔 FM이 강하다 <span class="en" style="font-size:24px;font-weight:500">· Noise</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">잡음은 주로 <b>진폭</b>을 흔듦 → 진폭에 정보를 싣는 AM이 약함</div><div class="mn" style="font-size:24px">Шуугиан далайцад нөлөөлдөг тул AM илүү эмзэг</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">02</span>&nbsp; 대신 FM은 넓다 <span class="en" style="font-size:24px;font-weight:500">· Bandwidth</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">FM은 AM보다 <b>대역폭</b>을 더 많이 씀 (음질 ↔ 대역폭)</div><div class="mn" style="font-size:24px">FM нь AM-ээс илүү өргөн зурвас эзэлнэ</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">03</span>&nbsp; FM과 PM은 형제 <span class="en" style="font-size:24px;font-weight:500">· Angle Modulation</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">둘 다 <b>각 변조</b>. 주파수 = 위상이 변하는 속도</div><div class="mn" style="font-size:24px">Хоёулаа өнцгийн модуляц; давтамж = фаз өөрчлөгдөх хурд</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">04</span>&nbsp; 디지털이면 이름이 바뀜 <span class="en" style="font-size:24px;font-weight:500">· Digital</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)"><b class="cyan">ASK · FSK · PSK</b>, 진폭+위상을 함께 쓰면 QAM</div><div class="mn" style="font-size:24px">Дижитал өгөгдөлд ASK·FSK·PSK, хослуулбал QAM</div></div>
+  </main>
+  <footer><div class="handle">#043</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · COMM</div><div class="meta">06 / 06</div></header>
+  <main class="center" style="gap:30px">
+    <div class="lang" style="font-size:26px">QUIZ · 4지선다</div>
+    <div style="font-size:58px;font-weight:800;line-height:1.3;letter-spacing:-.03em">반송파의 <span class="cyan">위상(phase)</span>을 바꿔<br>정보를 싣는 변조 방식은?</div>
+    <div><div class="en">Which modulation carries information by changing the carrier's phase?</div><div class="mn">Зөөгч долгионы фазыг өөрчилж мэдээлэл дамжуулдаг модуляц аль нь вэ?</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;text-align:left">
+      <div class="panel" style="padding:20px 24px;border-radius:20px"><div class="mono" style="font-size:34px;font-weight:700">① AM</div></div>
+      <div class="panel" style="padding:20px 24px;border-radius:20px"><div class="mono" style="font-size:34px;font-weight:700">② FM</div></div>
+      <div class="panel" style="padding:20px 24px;border-radius:20px"><div class="mono" style="font-size:34px;font-weight:700">③ PM</div></div>
+      <div class="panel" style="padding:20px 24px;border-radius:20px"><div class="mono" style="font-size:34px;font-weight:700">④ PCM</div></div>
+    </div>
+    <div><div style="font-size:30px;font-weight:700">💬 댓글로 정답 남기기 · 정답은 내일 스토리</div><div class="mn" style="margin-top:4px">Answer in the comments · Хариултаа коммент дээр үлдээгээрэй</div></div>
+  </main>
+  <footer><div class="handle">🔖 Save · 저장 · Хадгалах</div>{LOGO}</footer>
+</section>
