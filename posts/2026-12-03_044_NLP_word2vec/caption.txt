@@ -1,0 +1,29 @@
+🇰🇷 Word2Vec, 단어의 뜻을 어떻게 벡터로 배울까?
+⠀
+Word2Vec은 주변 단어를 맞히는 문제를 풀면서 단어 벡터를 학습하는 얕은 신경망이에요.
+비슷한 문맥에 나오는 단어는 뜻도 비슷하다는 분포 가설이 핵심이에요.
+⠀
+👉 CBOW는 주변 → 중심, Skip-gram은 중심 → 주변 단어를 예측해요!
+⠀
+⠀
+🇺🇸 Word2Vec — how does it learn the meaning of words as vectors?
+⠀
+Word2Vec is a shallow neural network that learns word vectors by predicting nearby words.
+It is built on the distributional hypothesis: words in similar contexts have similar meanings.
+⠀
+👉 CBOW predicts the center word from its context; Skip-gram predicts the context from the center word.
+⠀
+⠀
+🇲🇳 Word2Vec — үгийн утгыг векторт хэрхэн сургадаг вэ?
+⠀
+Word2Vec бол ойролцоох үгсийг таамаглаж үгийн векторыг сургадаг гүехэн нейрон сүлжээ.
+Ижил төстэй орчинд гардаг үгс утгаараа ч ойролцоо байдаг гэсэн тархалтын таамаглалд тулгуурладаг.
+⠀
+👉 CBOW хүрээлэх үгсээс төв үгийг, Skip-gram төв үгээс хүрээлэх үгсийг таамагладаг.
+⠀
+⠀
+✅ 어제 퀴즈 정답: ③ PM — PM은 반송파의 위상을 바꾸고, AM은 진폭, FM은 주파수를 바꿔요.
+💬 마지막 장 퀴즈 정답은 댓글로! · Answer the quiz in the comments · Хариултаа коммент дээр
+🔖 저장해두고 시험 전에 다시 보기
+⠀
+#CSlenlab #컴공lenlab #개발공부lenlab #NLPlenlab #Word2Veclenlab
