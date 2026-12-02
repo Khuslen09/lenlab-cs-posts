@@ -1,0 +1,17 @@
+🇰🇷 라디오 AM·FM, 뭘 바꾸는 걸까? 📻
+변조는 정보(짐)를 고주파 반송파(트럭)에 실어 보내는 과정. 진폭 → AM, 주파수 → FM, 위상 → PM.
+👉 잡음은 주로 진폭을 흔들어서 FM이 AM보다 잡음에 강하지만, 대역폭은 더 넓게 써요!
+
+🇺🇸 AM and FM radio — what exactly changes? 📻
+Modulation loads information (cargo) onto a high-frequency carrier (truck). Amplitude → AM, frequency → FM, phase → PM.
+👉 Noise mostly hits amplitude, so FM resists noise better than AM — but it uses more bandwidth!
+
+🇲🇳 Радиогийн AM·FM — яг юуг нь өөрчилдөг вэ? 📻
+Модуляц бол мэдээллийг (ачаа) өндөр давтамжтай зөөгч долгионд (ачааны машин) суулгаж дамжуулах. Далайц → AM, давтамж → FM, фаз → PM.
+👉 Шуугиан ихэвчлэн далайцад нөлөөлдөг тул FM нь AM-ээс шуугианд тэсвэртэй ч илүү өргөн зурвас эзэлдэг!
+
+💬 정답은 댓글로! · Drop your answer in the comments · Хариултаа коммент дээр үлдээгээрэй
+🔖 저장해두고 시험 전에 다시 보기 · Save for exam review · Шалгалтын өмнө дахин үзэхээр хадгалаарай
+➕ 팔로우하면 매일 1분 컴공 · Follow for a daily CS concept · Өдөр бүр нэг CS ойлголт авахыг хүсвэл дагаарай
+
+#CSlenlab #컴공lenlab #개발공부lenlab #컴퓨터공학 #개발자 #코딩공부 #computerscience #programming #codinglife #reels #릴스
