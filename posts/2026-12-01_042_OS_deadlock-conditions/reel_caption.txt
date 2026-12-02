@@ -1,0 +1,17 @@
+🇰🇷 서로 기다리다 둘 다 영원히 멈춘다? 🔒
+교착상태는 좁은 다리에서 마주친 두 차처럼, 프로세스들이 서로의 자원을 기다리며 멈춘 상태.
+👉 상호 배제·점유 대기·비선점·순환 대기 4가지가 모두 성립해야 발생 → 하나만 깨도 예방!
+
+🇺🇸 Both wait for each other and freeze forever? 🔒
+A deadlock is like two cars on a narrow bridge: processes wait forever for resources held by each other.
+👉 Mutual exclusion, hold and wait, no preemption, circular wait — all four needed, so breaking one prevents it!
+
+🇲🇳 Бие биеэ хүлээгээд мөнхөд зогсчих уу? 🔒
+Түгжрэл (deadlock) бол процессууд бие биеийн барьж буй нөөцийг хүлээж, мөнхөд зогсох байдал.
+👉 Харилцан үгүйсгэл, барьж байгаад хүлээх, булаалтгүй байдал, тойрог хүлээлт — дөрвүүлээ шаардлагатай тул нэгийг нь эвдэхэд л хангалттай!
+
+💬 정답은 댓글로! · Drop your answer in the comments · Хариултаа коммент дээр үлдээгээрэй
+🔖 저장해두고 시험 전에 다시 보기 · Save for exam review · Шалгалтын өмнө дахин үзэхээр хадгалаарай
+➕ 팔로우하면 매일 1분 컴공 · Follow for a daily CS concept · Өдөр бүр нэг CS ойлголт авахыг хүсвэл дагаарай
+
+#CSlenlab #컴공lenlab #개발공부lenlab #컴퓨터공학 #개발자 #코딩공부 #computerscience #programming #codinglife #reels #릴스

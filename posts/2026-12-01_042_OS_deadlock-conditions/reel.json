@@ -1,0 +1,84 @@
+{
+ "n": 42,
+ "tag": "OS",
+ "guest": "chipko",
+ "title": "교착상태 4가지 조건",
+ "scenes": [
+  {
+   "t": "hook",
+   "lines": [
+    "둘 다 기다리다",
+    "*영원히 멈춘다?*"
+   ],
+   "v": "서로 기다리다가 둘 다 영원히 멈춘다고? 교착상태 이야기야!",
+   "en": "Both wait for each other and freeze forever? That's deadlock!"
+  },
+  {
+   "t": "bubble",
+   "who": "guest",
+   "b": "*좁은 다리*에서 마주친\n두 차 같은 거야!",
+   "v": "좁은 다리 양쪽에서 들어온 두 차가 서로 비켜 주길 기다리면서 꼼짝 못 하는 거랑 같아!",
+   "en": "It's like two cars meeting on a narrow bridge, each waiting for the other to back off — neither can move!"
+  },
+  {
+   "t": "cards",
+   "items": [
+    {
+     "e": "🔒",
+     "t": "상호 배제",
+     "d": "자원은 한 번에\n*하나만* 사용"
+    },
+    {
+     "e": "✋",
+     "t": "점유 대기",
+     "d": "쥔 채로\n다른 자원을 기다림"
+    },
+    {
+     "e": "🚫",
+     "t": "비선점",
+     "d": "남의 자원을\n*강제로 못 뺏음*"
+    },
+    {
+     "e": "🔄",
+     "t": "순환 대기",
+     "d": "기다림이\n*원(cycle)*을 이룸"
+    }
+   ],
+   "v": "조건은 네 개! 상호 배제, 점유 대기, 비선점, 순환 대기. 이게 동시에 다 성립해야 생겨.",
+   "en": "Four conditions: mutual exclusion, hold and wait, no preemption, circular wait. All must hold at once."
+  },
+  {
+   "t": "bubble",
+   "who": "leng",
+   "pose": "think",
+   "b": "그럼 *하나만 깨면*\n되는 거 아니야?",
+   "v": "그럼 하나만 깨면 되겠네? 예를 들어 락을 모두 같은 순서로 잡으면 순환 대기가 깨져!",
+   "en": "So breaking just one is enough? For example, taking locks in the same order breaks the circular wait!"
+  },
+  {
+   "t": "point",
+   "text": "4가지 *모두(AND)* 성립해야 발생\n→ *하나만 깨도* 예방",
+   "v": "핵심! 네 개가 모두 필요하니까 하나만 깨도 예방할 수 있어.",
+   "en": "Key point: all four are needed, so breaking just one prevents it."
+  },
+  {
+   "t": "quiz",
+   "q": "교착상태는 4가지 조건 중\n하나만 성립해도 발생한다?",
+   "opts": [
+    "O",
+    "X"
+   ],
+   "ans": 1,
+   "v": "퀴즈! 교착상태는 네 가지 조건 중 하나만 성립해도 발생한다?",
+   "why": "4가지가 *동시에 모두*",
+   "why_v": "정답은 엑스! 네 가지가 동시에 모두 성립해야 해.",
+   "en": "Quiz! A deadlock occurs if just one of the four conditions holds. True or false?",
+   "why_en": "False! All four must hold at the same time."
+  },
+  {
+   "t": "outro",
+   "v": "헷갈리는 친구한테 공유해 줘! 내일 또 1분만 줘!",
+   "en": "Share this with a friend who mixes these up! Give me one more minute tomorrow!"
+  }
+ ]
+}
