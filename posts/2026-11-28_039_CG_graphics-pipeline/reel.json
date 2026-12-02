@@ -1,0 +1,79 @@
+{
+ "n": 39,
+ "tag": "CG",
+ "guest": null,
+ "title": "그래픽스 파이프라인",
+ "scenes": [
+  {
+   "t": "hook",
+   "lines": [
+    "3D 삼각형이",
+    "어떻게 *픽셀*이 될까?"
+   ],
+   "v": "게임 속 3D 삼각형은 어떻게 화면 픽셀이 될까?",
+   "en": "How does a 3D triangle in a game become pixels on your screen?"
+  },
+  {
+   "t": "bubble",
+   "who": "leng",
+   "pose": "explain",
+   "b": "*공장 컨베이어 벨트*를\n떠올려 봐!",
+   "v": "공장 컨베이어 벨트처럼, 삼각형 하나가 단계를 차례로 지나면서 픽셀로 바뀌는 거야!",
+   "en": "Like a factory conveyor belt, one triangle passes through each stage in order and becomes pixels!"
+  },
+  {
+   "t": "steps",
+   "items": [
+    "📐 정점 처리 — *좌표 변환*",
+    "🔺 도형 조립 · 클리핑",
+    "🟦 래스터화 — 칸 → *프래그먼트*",
+    "🎨 프래그먼트 처리 — *칸마다 색*",
+    "🧱 출력 병합 — 깊이 테스트"
+   ],
+   "v": "정점 좌표를 바꾸고, 삼각형으로 조립하고, 덮는 칸을 프래그먼트로 쪼갠 다음, 칸마다 색을 칠해서 합쳐!",
+   "en": "Transform the vertices, assemble the triangle, split covered cells into fragments, color each one, then merge!"
+  },
+  {
+   "t": "cards",
+   "items": [
+    {
+     "e": "📍",
+     "t": "정점 셰이더",
+     "d": "*정점마다* 실행\nMVP 행렬로 좌표 변환"
+    },
+    {
+     "e": "🎨",
+     "t": "프래그먼트 셰이더",
+     "d": "*프래그먼트마다* 실행\n칸마다 색(RGBA) 출력"
+    }
+   ],
+   "v": "우리가 직접 짜는 셰이더는 두 개! 정점 셰이더는 정점마다, 프래그먼트 셰이더는 프래그먼트마다 돌아.",
+   "en": "Two shaders you write yourself: the vertex shader runs per vertex, the fragment shader runs per fragment."
+  },
+  {
+   "t": "point",
+   "text": "프래그먼트 = *픽셀 후보*\n가림 처리는 *깊이 테스트(Z-버퍼)*",
+   "v": "프래그먼트는 픽셀 후보야. 깊이 테스트를 통과해야 화면에 남아!",
+   "en": "A fragment is a pixel candidate. It stays on screen only if it passes the depth test!"
+  },
+  {
+   "t": "quiz",
+   "q": "프래그먼트 셰이더는\n정점마다 한 번씩 실행된다?",
+   "opts": [
+    "O",
+    "X"
+   ],
+   "ans": 1,
+   "v": "퀴즈! 프래그먼트 셰이더는 정점마다 한 번씩 실행된다?",
+   "why": "정점마다 → *정점 셰이더*",
+   "why_v": "정답은 엑스! 정점마다 도는 건 정점 셰이더, 프래그먼트 셰이더는 프래그먼트마다!",
+   "en": "Quiz! The fragment shader runs once per vertex. True or false?",
+   "why_en": "False! The vertex shader runs per vertex; the fragment shader runs per fragment."
+  },
+  {
+   "t": "outro",
+   "v": "헷갈리는 친구한테 공유해 줘! 내일 또 1분만 줘!",
+   "en": "Share this with a friend who mixes these up! Give me one more minute tomorrow!"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+🇰🇷 3D 삼각형이 어떻게 화면 픽셀이 될까? 🎨
+정점 처리 → 도형 조립 → 래스터화 → 프래그먼트 처리 → 출력 병합, 컨베이어 벨트처럼 차례로!
+👉 정점 셰이더는 정점마다, 프래그먼트 셰이더는 프래그먼트마다 실행. 가림 처리는 깊이 테스트(Z-버퍼)!
+
+🇺🇸 How does a 3D triangle become pixels on your screen? 🎨
+Vertex processing → primitive assembly → rasterization → fragment processing → output merging, like a conveyor belt!
+👉 The vertex shader runs per vertex, the fragment shader per fragment. Hidden surfaces: the depth test (Z-buffer)!
+
+🇲🇳 3D гурвалжин хэрхэн дэлгэцийн пиксел болдог вэ? 🎨
+Орой боловсруулах → дүрс угсрах → растержуулах → фрагмент боловсруулах → гаралт нэгтгэх, дамжлага шиг дараалан!
+👉 Оройн шейдер орой бүрт, фрагмент шейдер фрагмент бүрт ажиллана. Далд гадаргууг гүний шалгалт (Z-buffer) шийднэ!
+
+💬 정답은 댓글로! · Drop your answer in the comments · Хариултаа коммент дээр үлдээгээрэй
+🔖 저장해두고 시험 전에 다시 보기 · Save for exam review · Шалгалтын өмнө дахин үзэхээр хадгалаарай
+➕ 팔로우하면 매일 1분 컴공 · Follow for a daily CS concept · Өдөр бүр нэг CS ойлголт авахыг хүсвэл дагаарай
+
+#CSlenlab #컴공lenlab #개발공부lenlab #컴퓨터공학 #개발자 #코딩공부 #computerscience #programming #codinglife #reels #릴스
