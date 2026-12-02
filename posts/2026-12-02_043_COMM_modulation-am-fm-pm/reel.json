@@ -8,46 +8,48 @@
    "t": "hook",
    "lines": [
     "라디오 AM·FM,",
-    "*뭘 바꾸는* 걸까?"
+    "*이름에 원리*가 있다"
    ],
-   "v": "라디오의 에이엠, 에프엠. 도대체 뭘 바꾸는 걸까?",
-   "en": "AM and FM radio — what exactly do they change?"
+   "v": "라디오의 에이엠, 에프엠. 사실 이름 안에 원리가 다 있어.",
+   "en": "The AM and FM on your radio? The whole idea is hidden in the names."
   },
   {
    "t": "bubble",
    "who": "guest",
-   "b": "반송파는 *트럭*,\n정보는 *짐*이야!",
-   "v": "반송파는 트럭, 보낼 정보는 짐! 짐을 고주파 트럭에 실어 보내는 게 변조야.",
-   "en": "The carrier is a truck, the information is cargo! Loading cargo onto a high-frequency truck is modulation."
+   "b": "반송파는 *트럭*,\n정보는 *짐*!",
+   "v": "정보는 짐, 반송파는 그 짐을 싣고 달리는 고주파 트럭이야. 싣는 게 바로 변조!",
+   "en": "Information is the cargo; the carrier is a high-frequency truck hauling it. Loading it up is modulation!"
   },
   {
    "t": "code",
-   "code": "s(t) = *A*·sin(2π*f*t + *φ*)\nAM → 진폭 A\nFM → 주파수 f\nPM → 위상 φ",
-   "v": "반송파엔 진폭, 주파수, 위상이 있어. 진폭을 바꾸면 에이엠, 주파수면 에프엠, 위상이면 피엠!",
-   "en": "A carrier has amplitude, frequency and phase. Change amplitude for AM, frequency for FM, phase for PM!"
+   "code": "s(t) = *A*·sin(2π*f*t + *φ*)\nA = 진폭 (파도 높이)\nf = 주파수 (파도 간격)\nφ = 위상 (파형의 위치)",
+   "v": "근데 트럭엔 손잡이가 세 개 있어. 높이인 진폭, 간격인 주파수, 위치인 위상. 이 중 하나를 바꾸는 거야.",
+   "en": "The truck has three knobs: amplitude (height), frequency (spacing), phase (position). You turn just one."
   },
   {
-   "t": "cards",
+   "t": "steps",
    "items": [
-    {
-     "e": "📻",
-     "t": "AM",
-     "d": "진폭에 정보\n잡음에 *약함*"
-    },
-    {
-     "e": "🎵",
-     "t": "FM",
-     "d": "주파수에 정보\n잡음에 *강함*\n대신 대역폭 ↑"
-    }
+    "📦 보낼 데이터: *1 0 1 0*",
+    "📏 AM — 진폭을 *크게 / 작게*",
+    "〰️ FM — *촘촘하게 / 듬성듬성*",
+    "🔄 PM — 0에서 파형이 *180° 뒤집힘*"
    ],
-   "v": "잡음은 주로 진폭을 흔들어서 에이엠이 약해. 에프엠은 잡음에 강한 대신 대역폭을 더 써!",
-   "en": "Noise mostly shakes amplitude, so AM is weaker. FM resists noise but uses more bandwidth!"
+   "v": "일 영 일 영을 보내면, 에이엠은 높이로, 에프엠은 간격으로, 피엠은 파형을 뒤집어서 표시해.",
+   "en": "To send 1 0 1 0, AM uses height, FM uses spacing, and PM flips the wave."
+  },
+  {
+   "t": "bubble",
+   "who": "leng",
+   "pose": "think",
+   "b": "그럼 뭐가\n*제일 좋은데?*",
+   "v": "그럼 뭐가 제일 좋냐고? 잡음은 주로 높이를 흔들거든. 그래서 높이에 싣는 에이엠이 약해.",
+   "en": "So which is best? Noise mostly shakes the height, so AM, which uses height, suffers most."
   },
   {
    "t": "point",
-   "text": "AM = *진폭* · FM = *주파수* · PM = *위상*\n디지털이면 ASK · FSK · PSK",
-   "v": "정리! 진폭, 주파수, 위상. 디지털 데이터면 이름이 에이에스케이, 에프에스케이, 피에스케이로 바뀌어.",
-   "en": "Recap: amplitude, frequency, phase. For digital data they become ASK, FSK and PSK."
+   "text": "FM = 잡음에 *강함*\n대신 *대역폭*을 더 씀",
+   "v": "에프엠은 더 깨끗한 대신 대역폭을 더 써. 음질이냐, 대역폭이냐의 선택이야.",
+   "en": "FM is cleaner but uses more bandwidth. It's quality versus bandwidth."
   },
   {
    "t": "quiz",
@@ -59,11 +61,11 @@
     "PCM"
    ],
    "ans": 2,
-   "v": "퀴즈! 반송파의 위상을 바꿔서 정보를 싣는 변조 방식은?",
+   "v": "퀴즈! 위상을 바꿔서 정보를 싣는 방식은?",
    "why": "위상(Phase) → *PM*",
-   "why_v": "정답은 피엠! 페이즈 모듈레이션이야.",
-   "en": "Quiz! Which modulation carries information by changing the carrier's phase?",
-   "why_en": "PM — phase modulation!"
+   "why_v": "정답은 피엠! 위상이 영어로 페이즈거든.",
+   "en": "Quiz! Which one carries data by changing the carrier's phase?",
+   "why_en": "PM! Phase is the P in PM."
   },
   {
    "t": "outro",
