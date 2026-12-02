@@ -1,0 +1,17 @@
+🇰🇷 6주차 개념 6개, 다 기억나? 🧠
+이진 탐색 / 컴파일 과정 / TCP vs UDP / 손실 함수 / 배열과 포인터 / 그래픽스 파이프라인
+👉 제일 헷갈리는 것: 선언만 한 함수는 컴파일은 통과, undefined reference는 링크 에러!
+
+🇺🇸 Week 6: do you remember all six concepts? 🧠
+Binary search / compilation process / TCP vs UDP / loss functions / arrays & pointers / graphics pipeline
+👉 Most confused: a declared-but-undefined function passes compilation — undefined reference comes from the linker!
+
+🇲🇳 6-р долоо хоногийн 6 ойлголтоо санаж байна уу? 🧠
+Хоёртын хайлт / хөрвүүлэлтийн үе шат / TCP ба UDP / алдагдлын функц / массив ба заагч / графикийн дамжлага
+👉 Хамгийн их андуурдаг: зарласан ч тодорхойлоогүй функц хөрвүүлэлтийг давдаг — undefined reference алдаа холбох үед гардаг!
+
+💬 정답은 댓글로! · Drop your answer in the comments · Хариултаа коммент дээр үлдээгээрэй
+🔖 저장해두고 시험 전에 다시 보기 · Save for exam review · Шалгалтын өмнө дахин үзэхээр хадгалаарай
+➕ 팔로우하면 매일 1분 컴공 · Follow for a daily CS concept · Өдөр бүр нэг CS ойлголт авахыг хүсвэл дагаарай
+
+#CSlenlab #컴공lenlab #개발공부lenlab #컴퓨터공학 #개발자 #코딩공부 #computerscience #programming #codinglife #reels #릴스

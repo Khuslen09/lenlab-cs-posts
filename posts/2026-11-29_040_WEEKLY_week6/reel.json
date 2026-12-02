@@ -1,0 +1,64 @@
+{
+ "n": 40,
+ "tag": "WEEKLY",
+ "guest": "chipko",
+ "title": "6주차 복습",
+ "scenes": [
+  {
+   "t": "hook",
+   "lines": [
+    "6주차 개념 6개",
+    "*다 기억나?*"
+   ],
+   "v": "6주차 복습! 이번 주 개념 여섯 개, 다 기억나?",
+   "en": "Week 6 review! Do you remember all six concepts?"
+  },
+  {
+   "t": "steps",
+   "items": [
+    "🔎 이진 탐색 — *O(log n)*",
+    "⚙️ 전처리 → 컴파일 → *어셈블* → 링크",
+    "📦 TCP *신뢰성* · UDP *속도*",
+    "📉 손실 — 회귀 MSE · 분류 *교차 엔트로피*",
+    "👉 arr[i] = *＊(arr + i)*",
+    "🎨 정점 → 래스터화 → *프래그먼트*"
+   ],
+   "v": "이진 탐색, 컴파일 과정, 티씨피와 유디피, 손실 함수, 배열과 포인터, 그래픽스 파이프라인!",
+   "en": "Binary search, the compilation process, TCP vs UDP, loss functions, arrays and pointers, the graphics pipeline!"
+  },
+  {
+   "t": "bubble",
+   "who": "guest",
+   "b": "제일 헷갈리는 건\n*undefined reference*!",
+   "v": "이번 주 제일 헷갈리는 건, 선언만 하고 정의 안 한 함수가 어디서 에러 나냐는 거야!",
+   "en": "This week's most confusing: where does a declared-but-undefined function fail?"
+  },
+  {
+   "t": "point",
+   "text": "선언만 한 함수 → 컴파일은 *통과*\nundefined reference는 *링크 에러*",
+   "v": "컴파일은 통과해! 언디파인드 레퍼런스는 링크 단계에서 나는 에러야.",
+   "en": "It passes compilation! Undefined reference is an error from the linking step."
+  },
+  {
+   "t": "quiz",
+   "q": "기계어 목적 파일(.o)을\n만드는 단계는?",
+   "opts": [
+    "전처리",
+    "컴파일",
+    "어셈블",
+    "링크"
+   ],
+   "ans": 2,
+   "v": "퀴즈! 기계어로 된 목적 파일, 닷 오를 만드는 단계는?",
+   "why": "어셈블리어 → 기계어 .o = *어셈블*",
+   "why_v": "정답은 어셈블! 어셈블리어를 기계어로 바꿔.",
+   "en": "Quiz! Which step produces the machine-code object file (.o)?",
+   "why_en": "Assembly! It turns assembly code into machine code."
+  },
+  {
+   "t": "outro",
+   "v": "몇 개 맞혔는지 댓글로 알려 줘! 다음 주도 렝이랑!",
+   "en": "Tell me your score! Next week with Leng too!"
+  }
+ ]
+}
