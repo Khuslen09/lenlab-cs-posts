@@ -1,0 +1,69 @@
+{
+ "n": 41,
+ "tag": "DISC",
+ "guest": null,
+ "title": "집합과 집합 연산",
+ "scenes": [
+  {
+   "t": "hook",
+   "lines": [
+    "{1, 2, 3} = {3, 1, 2}",
+    "*왜 같을까?*"
+   ],
+   "v": "일 이 삼이랑 삼 일 이가 같은 집합이라고? 왜 그럴까?",
+   "en": "{1, 2, 3} and {3, 1, 2} are the same set? Why?"
+  },
+  {
+   "t": "bubble",
+   "who": "leng",
+   "pose": "explain",
+   "b": "집합은 *출석부*야!\n있냐 없냐만 중요해",
+   "v": "집합은 출석부 같아. 순서도 중복도 상관없고, 그 원소가 있냐 없냐만 중요해!",
+   "en": "A set is like an attendance list: order and duplicates don't matter — only whether an element is in it!"
+  },
+  {
+   "t": "steps",
+   "items": [
+    "🅰️ A = {1,2,3,4} · B = {3,4,5}",
+    "🔗 A∪B = *{1,2,3,4,5}* 합집합",
+    "🤝 A∩B = *{3,4}* 교집합",
+    "➖ A−B = *{1,2}* · B−A = {5}"
+   ],
+   "v": "에이가 일 이 삼 사, 비가 삼 사 오면, 합집합은 일부터 오, 교집합은 삼 사, 에이 빼기 비는 일 이!",
+   "en": "With A = {1,2,3,4} and B = {3,4,5}: the union is 1 to 5, the intersection is {3,4}, and A − B is {1,2}!"
+  },
+  {
+   "t": "code",
+   "code": "A | B   # 합 {1, 2, 3, 4, 5}\nA & B   # 교 {3, 4}\nA - B   # 차 {1, 2}\n*set()*  # 빈 집합 ({}는 dict)",
+   "v": "파이썬에선 바, 앰퍼샌드, 빼기로 바로 돼. 빈 집합은 중괄호가 아니라 셋 괄호!",
+   "en": "In Python it's |, & and −. And the empty set is set(), not {}!"
+  },
+  {
+   "t": "point",
+   "text": "*∈* 원소 · *⊆* 부분집합\nA−B ≠ B−A (보통)",
+   "v": "원소와 부분집합을 헷갈리지 말고, 차집합은 순서가 중요해!",
+   "en": "Don't mix up element and subset, and order matters for set difference!"
+  },
+  {
+   "t": "quiz",
+   "q": "A = {1,2,3}, B = {2,3,4}일 때\n|A ∪ B|는?",
+   "opts": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "ans": 2,
+   "v": "퀴즈! 에이가 일 이 삼, 비가 이 삼 사일 때, 합집합의 원소 개수는?",
+   "why": "{1,2,3,4} → 겹치는 2·3은 *한 번만*",
+   "why_v": "정답은 사! 겹치는 이랑 삼은 한 번만 세.",
+   "en": "Quiz! A = {1,2,3}, B = {2,3,4}. How many elements are in A ∪ B?",
+   "why_en": "4! The shared 2 and 3 count only once."
+  },
+  {
+   "t": "outro",
+   "v": "헷갈리는 친구한테 공유해 줘! 내일 또 1분만 줘!",
+   "en": "Share this with a friend who mixes these up! Give me one more minute tomorrow!"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+🇰🇷 {1, 2, 3}이랑 {3, 1, 2}가 같은 집합? 🧮
+집합은 출석부처럼 순서도 중복도 없이, 원소가 있냐 없냐만 중요해요. 합(∪)·교(∩)·차(−)·여(ᶜ)집합!
+👉 ∈는 원소, ⊆는 부분집합! 그리고 A−B와 B−A는 보통 달라요.
+
+🇺🇸 {1, 2, 3} and {3, 1, 2} are the same set? 🧮
+Like an attendance list, a set has no order and no duplicates — only membership matters. Union (∪), intersection (∩), difference (−), complement (ᶜ)!
+👉 ∈ means element, ⊆ means subset! And A−B is usually not B−A.
+
+🇲🇳 {1, 2, 3} ба {3, 1, 2} нэг олонлог уу? 🧮
+Олонлог бол давхардалгүй элементүүдийн цуглуулга — дараалал, давхардал хамаагүй. Нэгдэл (∪), огтлолцол (∩), ялгавар (−), гүйцээлт (ᶜ)!
+👉 ∈ нь элемент, ⊆ нь дэд олонлог! Мөн A−B ба B−A ихэвчлэн өөр байдаг.
+
+💬 정답은 댓글로! · Drop your answer in the comments · Хариултаа коммент дээр үлдээгээрэй
+🔖 저장해두고 시험 전에 다시 보기 · Save for exam review · Шалгалтын өмнө дахин үзэхээр хадгалаарай
+➕ 팔로우하면 매일 1분 컴공 · Follow for a daily CS concept · Өдөр бүр нэг CS ойлголт авахыг хүсвэл дагаарай
+
+#CSlenlab #컴공lenlab #개발공부lenlab #컴퓨터공학 #개발자 #코딩공부 #computerscience #programming #codinglife #reels #릴스
