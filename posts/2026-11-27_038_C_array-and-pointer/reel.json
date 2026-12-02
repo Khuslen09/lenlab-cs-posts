@@ -1,0 +1,74 @@
+{
+ "n": 38,
+ "tag": "C",
+ "guest": "chipko",
+ "title": "배열과 포인터",
+ "scenes": [
+  {
+   "t": "hook",
+   "lines": [
+    "배열 이름은",
+    "*주소*라고?"
+   ],
+   "v": "배열 이름이 사실은 주소라고? 배열이랑 포인터, 뭐가 같고 뭐가 다를까?",
+   "en": "An array name is actually an address? Arrays and pointers — what's the same, what's different?"
+  },
+  {
+   "t": "bubble",
+   "who": "guest",
+   "b": "배열은 *나란히 붙은 사물함*,\n이름은 *첫 칸 위치*!",
+   "v": "배열은 나란히 붙은 사물함이야. 배열 이름은 식에서 쓰면 대부분 첫 칸의 주소로 바뀌어!",
+   "en": "An array is a row of lockers side by side. In most expressions, its name turns into the address of the first one!"
+  },
+  {
+   "t": "code",
+   "code": "int arr[3] = {10, 20, 30};\nint ＊p = arr;      // = &arr[0]\n＊(p + 1)  // *20*\narr[i] == ＊(arr + i)",
+   "v": "피 플러스 일은 한 바이트가 아니라 원소 한 칸 이동! 그래서 에이알알 아이는 별 에이알알 플러스 아이랑 같아.",
+   "en": "p + 1 moves one element, not one byte! So arr[i] is the same as ＊(arr + i)."
+  },
+  {
+   "t": "cards",
+   "items": [
+    {
+     "e": "📦",
+     "t": "배열",
+     "d": "원소를 담는 공간\nsizeof = *배열 전체*\narr++ → *오류*"
+    },
+    {
+     "e": "👉",
+     "t": "포인터",
+     "d": "주소 하나를 담는 변수\nsizeof = *포인터 크기*\np++ → OK"
+    }
+   ],
+   "v": "하지만 같진 않아! 배열은 원소를 담는 공간이라 이름을 못 바꾸고, 포인터는 주소 하나 담는 변수라 피 플러스 플러스가 돼.",
+   "en": "But they're not the same! An array holds the elements, so its name can't change; a pointer is a variable holding one address, so p++ works."
+  },
+  {
+   "t": "point",
+   "text": "*arr[i] = ＊(arr + i)*\n단, 배열 이름은 *바꿀 수 없다*",
+   "v": "핵심! 인덱스는 포인터 연산이지만, 배열 이름은 바꿀 수 없어.",
+   "en": "Key point: indexing is pointer arithmetic, but you can't change an array's name."
+  },
+  {
+   "t": "quiz",
+   "q": "int a[4] = {1,2,3,4};\nint *p = a + 1;\n＊(p + 2)의 값은?",
+   "opts": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "ans": 2,
+   "v": "퀴즈! 에이가 일 이 삼 사이고 피가 에이 플러스 일일 때, 별 피 플러스 이는?",
+   "why": "p는 a[1] → ＊(p + 2)는 *a[3]*",
+   "why_v": "정답은 사! 피가 에이 일을 가리키니까 두 칸 가면 에이 삼이야.",
+   "en": "Quiz! a is {1,2,3,4} and p = a + 1. What is ＊(p + 2)?",
+   "why_en": "4! p points to a[1], so two steps later is a[3]."
+  },
+  {
+   "t": "outro",
+   "v": "헷갈리는 친구한테 공유해 줘! 내일 또 1분만 줘!",
+   "en": "Share this with a friend who mixes these up! Give me one more minute tomorrow!"
+  }
+ ]
+}

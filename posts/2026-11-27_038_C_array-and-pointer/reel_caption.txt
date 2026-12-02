@@ -1,0 +1,17 @@
+🇰🇷 배열 이름이 사실은 주소라고? 👉
+배열은 같은 타입 값이 연속으로 놓인 묶음, 이름은 식에서 대부분 첫 원소의 주소(&arr[0])로 바뀜.
+👉 arr[i] = *(arr + i)! 하지만 배열 이름은 arr++처럼 바꿀 수 없어요.
+
+🇺🇸 An array name is actually an address? 👉
+An array is a block of same-type values side by side; in most expressions its name becomes the address of the first element (&arr[0]).
+👉 arr[i] = *(arr + i)! But you can't change the array name itself, like arr++.
+
+🇲🇳 Массивын нэр үнэндээ хаяг гэж үү? 👉
+Массив бол санах ойд дараалан байрласан ижил төрлийн утгууд; нэр нь ихэнх илэрхийлэлд эхний элементийн хаяг (&arr[0]) болж хувирна.
+👉 arr[i] = *(arr + i)! Гэхдээ массивын нэрийг arr++ гэж өөрчилж болохгүй.
+
+💬 정답은 댓글로! · Drop your answer in the comments · Хариултаа коммент дээр үлдээгээрэй
+🔖 저장해두고 시험 전에 다시 보기 · Save for exam review · Шалгалтын өмнө дахин үзэхээр хадгалаарай
+➕ 팔로우하면 매일 1분 컴공 · Follow for a daily CS concept · Өдөр бүр нэг CS ойлголт авахыг хүсвэл дагаарай
+
+#CSlenlab #컴공lenlab #개발공부lenlab #컴퓨터공학 #개발자 #코딩공부 #computerscience #programming #codinglife #reels #릴스
