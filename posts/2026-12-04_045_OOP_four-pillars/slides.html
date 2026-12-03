@@ -1,0 +1,144 @@
+<!-- #045 OOP · Four Pillars of OOP — body only; build.py wraps it with templates/card-template.html -->
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · OOP</div><div class="meta">#045 · 2026.12.04</div></header>
+  <main class="center">
+    <div><div class="lang">EN</div><div style="font-family:JBM;font-weight:700;font-size:64px;line-height:1.15">The <span class="blue">4 Pillars</span> of OOP</div></div>
+    <div><div class="lang">KO</div><div style="font-size:84px;font-weight:800;line-height:1.22;letter-spacing:-.03em"><span class="blue">OOP 4대 특징</span>,<br>바로 <span class="cyan">설명</span>할 수 있어?</div></div>
+    <div><div class="lang">MN</div><div style="font-size:40px;line-height:1.4;color:var(--mute)">ООП-ийн 4 үндсэн зарчим —<br>шууд тайлбарлаж чадах уу?</div></div>
+  </main>
+  <footer><div class="handle">01 / 06</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · OOP</div><div class="meta">02 / 06</div></header>
+  <main>
+    <div><div style="font-size:60px;font-weight:800;letter-spacing:-.03em">한 줄 정의</div><div class="en" style="margin-top:6px">Definition · Тодорхойлолт</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+    <div class="panel" style="border-left:6px solid var(--blue);padding:22px 24px">
+      <div class="mono blue" style="font-size:21px;font-weight:700;letter-spacing:.06em;margin-bottom:8px">ABSTRACTION · 추상화</div>
+      <div style="font-size:30px;line-height:1.4;margin-bottom:8px">공통된 <b>핵심만</b> 뽑아 모델로 정의</div>
+      <div class="en" style="font-size:22px">Keep only the essentials.</div>
+      <div class="mn" style="font-size:22px">Хийсвэрлэл: гол шинжийг л үлдээх</div>
+    </div>
+    <div class="panel" style="border-left:6px solid var(--blue);padding:22px 24px">
+      <div class="mono blue" style="font-size:21px;font-weight:700;letter-spacing:.06em;margin-bottom:8px">ENCAPSULATION · 캡슐화</div>
+      <div style="font-size:30px;line-height:1.4;margin-bottom:8px">데이터와 메서드를 묶고 내부는 <b>숨김</b></div>
+      <div class="en" style="font-size:22px">Bundle data &amp; methods, hide inside.</div>
+      <div class="mn" style="font-size:22px">Инкапсуляц: нэгтгэж, дотоодыг нуух</div>
+    </div>
+    <div class="panel" style="border-left:6px solid var(--blue);padding:22px 24px">
+      <div class="mono blue" style="font-size:21px;font-weight:700;letter-spacing:.06em;margin-bottom:8px">INHERITANCE · 상속</div>
+      <div style="font-size:30px;line-height:1.4;margin-bottom:8px">부모 클래스의 필드·메서드를 <b>물려받음</b></div>
+      <div class="en" style="font-size:22px">Reuse a parent's fields &amp; methods.</div>
+      <div class="mn" style="font-size:22px">Удамшил: эцэг классаас өвлөх</div>
+    </div>
+    <div class="panel" style="border-left:6px solid var(--cyan);padding:22px 24px">
+      <div class="mono cyan" style="font-size:21px;font-weight:700;letter-spacing:.06em;margin-bottom:8px">POLYMORPHISM · 다형성</div>
+      <div style="font-size:30px;line-height:1.4;margin-bottom:8px">같은 호출이 <b>객체마다 다르게</b> 동작</div>
+      <div class="en" style="font-size:22px">One call, different behavior.</div>
+      <div class="mn" style="font-size:22px">Полиморфизм: объект бүрт өөр үйлдэл</div>
+    </div>
+    </div>
+    <div style="margin-top:auto">
+      <div style="font-size:32px;font-weight:700">추상화·<span class="blue">캡슐화</span>·상속·<span class="cyan">다형성</span> = 객체지향의 뼈대</div>
+      <div class="en" style="margin-top:6px">The backbone of object-oriented design</div>
+    </div>
+  </main>
+  <footer><div class="handle">#045</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · OOP</div><div class="meta">03 / 06</div></header>
+  <main>
+    <div>
+      <div style="font-size:56px;font-weight:800;letter-spacing:-.03em;line-height:1.25"><span class="blue">자동차</span>로 보는 4대 특징</div>
+      <div class="en" style="margin-top:8px">The 4 pillars, explained with a car</div>
+      <div class="mn">4 зарчмыг машинаар тайлбарлавал</div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+      <div style="border:2px solid var(--blue);border-radius:24px;padding:26px;background:rgba(9,132,227,.07)">
+        <div style="font-size:52px">🎛️</div>
+        <div class="blue" style="font-size:32px;font-weight:800;margin-top:6px">추상화</div>
+        <div style="font-size:27px;line-height:1.45;margin-top:8px">운전자는 <b>핸들·페달</b>만 알면 됨</div>
+        <div class="en" style="font-size:22px;margin-top:6px">Driver only needs wheel &amp; pedals</div>
+        <div class="mn" style="font-size:22px">Жолооч жолоо, дөрөөг л мэдэхэд болно</div>
+      </div>
+      <div style="border:2px solid var(--blue);border-radius:24px;padding:26px;background:rgba(9,132,227,.07)">
+        <div style="font-size:52px">🔒</div>
+        <div class="blue" style="font-size:32px;font-weight:800;margin-top:6px">캡슐화</div>
+        <div style="font-size:27px;line-height:1.45;margin-top:8px">엔진은 <b>보닛 안</b>에 숨김</div>
+        <div class="en" style="font-size:22px;margin-top:6px">Engine is hidden under the hood</div>
+        <div class="mn" style="font-size:22px">Хөдөлгүүр капотын дор нуугдана</div>
+      </div>
+      <div style="border:2px solid var(--blue);border-radius:24px;padding:26px;background:rgba(9,132,227,.07)">
+        <div style="font-size:52px">🧬</div>
+        <div class="blue" style="font-size:32px;font-weight:800;margin-top:6px">상속</div>
+        <div style="font-size:27px;line-height:1.45;margin-top:8px">전기차도 자동차 기능을 <b>물려받음</b></div>
+        <div class="en" style="font-size:22px;margin-top:6px">An EV inherits what every car does</div>
+        <div class="mn" style="font-size:22px">Цахилгаан машин машины чадварыг өвлөнө</div>
+      </div>
+      <div style="border:2px solid var(--cyan);border-radius:24px;padding:26px">
+        <div style="font-size:52px">⚡</div>
+        <div class="cyan" style="font-size:32px;font-weight:800;margin-top:6px">다형성</div>
+        <div style="font-size:27px;line-height:1.45;margin-top:8px">같은 가속 페달, <b>엔진·모터</b>가 다르게 동작</div>
+        <div class="en" style="font-size:22px;margin-top:6px">Same pedal, engine or motor reacts</div>
+        <div class="mn" style="font-size:22px">Нэг дөрөө, өөр өөрөөр ажиллана</div>
+      </div>
+    </div>
+  </main>
+  <footer><div class="handle">#045</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · OOP</div><div class="meta">04 / 06</div></header>
+  <main>
+    <div><div style="font-size:56px;font-weight:800;letter-spacing:-.03em">Java 코드 한 장에 4개</div><div class="en" style="margin-top:6px">All 4 in Java · Java-д 4-үүлээ</div></div>
+    <div class="panel" style="background:var(--code);padding:32px 38px">
+<pre class="mono" style="font-size:25px;line-height:1.6;color:var(--white)"><span class="blue">abstract class</span> Animal {          <span style="color:var(--dim)">// 추상화</span>
+  <span class="blue">private</span> String name = <span class="cyan">"Animal"</span>; <span style="color:var(--dim)">// 캡슐화</span>
+  String getName() { <span class="blue">return</span> name; }
+  <span class="blue">abstract</span> String sound();
+}
+<span class="blue">class</span> Dog <span class="blue">extends</span> Animal {         <span style="color:var(--dim)">// 상속</span>
+  String sound() { <span class="blue">return</span> <span class="cyan">"Woof"</span>; }
+}
+Animal a = <span class="blue">new</span> Dog();              <span style="color:var(--dim)">// 다형성</span>
+System.out.println(a.sound());     <span style="color:var(--dim)">// Woof</span></pre>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">①</span> <b>private</b> name은 getName()으로만 읽음</div><div class="mn" style="margin-left:40px">EN: Read only via getName() · MN: Зөвхөн getName()-ээр</div></div>
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">②</span> Dog는 <b>extends</b>로 getName()을 물려받음</div><div class="mn" style="margin-left:40px">EN: Dog inherits getName() · MN: Dog нь getName()-г өвлөнө</div></div>
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">③</span> 타입은 Animal, 실행은 <b>Dog의 sound()</b> → 다형성</div><div class="mn" style="margin-left:40px">EN: Dog's method runs · MN: Dog-ийн метод ажиллана</div></div>
+    </div>
+  </main>
+  <footer><div class="handle">#045</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · OOP</div><div class="meta">05 / 06</div></header>
+  <main style="gap:20px">
+    <div><div style="font-size:56px;font-weight:800;letter-spacing:-.03em">여기서 꼭 헷갈린다</div><div class="en" style="margin-top:6px">Check points · Анхаарах зүйлс</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">01</span>&nbsp; 추상화 vs 캡슐화 <span class="en" style="font-size:24px;font-weight:500">· What vs Hide</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">추상화 = <b>무엇을 보여줄지</b> / 캡슐화 = <b>내부를 숨기는 방법</b></div><div class="mn" style="font-size:24px">Хийсвэрлэл: юуг харуулах · Инкапсуляц: дотоодыг нуух</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">02</span>&nbsp; 다형성의 두 얼굴 <span class="en" style="font-size:24px;font-weight:500">· Override &amp; Overload</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">실행 시점 = <b class="cyan">오버라이딩</b> · 컴파일 시점 = 오버로딩</div><div class="mn" style="font-size:24px">Ажиллах үед: override · Хөрвүүлэх үед: overload</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">03</span>&nbsp; Java 상속은 하나만 <span class="en" style="font-size:24px;font-weight:500">· Single Inheritance</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">extends는 <b>1개</b>, 인터페이스 implements는 여러 개 가능</div><div class="mn" style="font-size:24px">extends ганцхан, interface олныг implements хийж болно</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">04</span>&nbsp; 상속은 is-a 관계 <span class="en" style="font-size:24px;font-weight:500">· is-a, not has-a</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">Dog <b>is an</b> Animal일 때만 상속. 가진 관계(has-a)는 조합</div><div class="mn" style="font-size:24px">is-a үед л удамшил, has-a бол бүрдүүлэлт (composition)</div></div>
+  </main>
+  <footer><div class="handle">#045</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · OOP</div><div class="meta">06 / 06</div></header>
+  <main class="center" style="gap:26px">
+    <div class="lang" style="font-size:26px">QUIZ · 4지선다</div>
+    <div style="font-size:58px;font-weight:800;line-height:1.3;letter-spacing:-.03em">같은 메서드 호출이<br>객체마다 <span class="cyan">다르게 동작</span>하는<br>OOP 특징은?</div>
+    <div><div class="en">Which OOP pillar lets one method call behave differently per object?</div><div class="mn">Нэг методын дуудлага объект бүрт өөр ажиллах ООП зарчим аль вэ?</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;text-align:left">
+      <div class="panel" style="padding:18px 22px;border-radius:20px"><div style="font-size:30px;font-weight:700">① 캡슐화</div><div class="en" style="font-size:20px">Encapsulation</div><div class="mn" style="font-size:20px">Инкапсуляц</div></div>
+      <div class="panel" style="padding:18px 22px;border-radius:20px"><div style="font-size:30px;font-weight:700">② 상속</div><div class="en" style="font-size:20px">Inheritance</div><div class="mn" style="font-size:20px">Удамшил</div></div>
+      <div class="panel" style="padding:18px 22px;border-radius:20px"><div style="font-size:30px;font-weight:700">③ 다형성</div><div class="en" style="font-size:20px">Polymorphism</div><div class="mn" style="font-size:20px">Полиморфизм</div></div>
+      <div class="panel" style="padding:18px 22px;border-radius:20px"><div style="font-size:30px;font-weight:700">④ 추상화</div><div class="en" style="font-size:20px">Abstraction</div><div class="mn" style="font-size:20px">Хийсвэрлэл</div></div>
+    </div>
+    <div><div style="font-size:30px;font-weight:700">💬 댓글로 정답 남기기 · 정답은 내일 스토리</div><div class="mn" style="margin-top:4px">Answer in the comments · Хариултаа коммент дээр үлдээгээрэй</div></div>
+  </main>
+  <footer><div class="handle">🔖 Save · 저장 · Хадгалах</div>{LOGO}</footer>
+</section>

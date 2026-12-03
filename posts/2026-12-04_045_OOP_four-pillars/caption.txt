@@ -1,0 +1,29 @@
+🇰🇷 OOP 4대 특징, 바로 설명할 수 있어?
+⠀
+추상화는 핵심만 뽑아 정의하고, 캡슐화는 데이터와 메서드를 묶어 내부를 숨겨요.
+상속은 부모의 기능을 물려받고, 다형성은 같은 호출이 객체마다 다르게 동작하는 거예요.
+⠀
+👉 부모 타입 변수로 불러도 실행되는 건 실제 객체가 오버라이딩한 메서드!
+⠀
+⠀
+🇺🇸 The 4 pillars of OOP — can you explain them right away?
+⠀
+Abstraction keeps only the essentials, and encapsulation bundles data with methods and hides the inside.
+Inheritance reuses a parent's features, and polymorphism lets one call behave differently per object.
+⠀
+👉 Even through a parent-type variable, the actual object's overridden method is what runs.
+⠀
+⠀
+🇲🇳 ООП-ийн 4 үндсэн зарчим — шууд тайлбарлаж чадах уу?
+⠀
+Хийсвэрлэл зөвхөн гол шинжийг үлдээж, инкапсуляц өгөгдөл ба методыг нэгтгэн дотоодыг нууна.
+Удамшил эцэг классын чадварыг өвлөж, полиморфизм нэг дуудлагыг объект бүрт өөрөөр ажиллуулна.
+⠀
+👉 Эцэг төрлийн хувьсагчаар дуудсан ч бодит объектын дахин тодорхойлсон (override) метод ажиллана.
+⠀
+⠀
+✅ 어제 퀴즈 정답: ② 중심 단어로 주변 단어 예측 — Skip-gram은 중심 → 주변을 예측하고, 주변 → 중심은 CBOW예요.
+💬 마지막 장 퀴즈 정답은 댓글로! · Answer the quiz in the comments · Хариултаа коммент дээр
+🔖 저장해두고 시험 전에 다시 보기
+⠀
+#CSlenlab #컴공lenlab #개발공부lenlab #OOPlenlab #Polymorphismlenlab
