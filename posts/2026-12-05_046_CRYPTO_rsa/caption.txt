@@ -1,0 +1,29 @@
+🇰🇷 RSA는 왜 안전할까?
+⠀
+RSA는 누구나 받을 수 있는 공개키로 암호화하고, 나만 가진 개인키로 복호화하는 공개키 암호예요.
+두 큰 소수 p, q를 곱한 n은 공개해도, n에서 p와 q를 다시 찾는 소인수분해가 너무 어려워서 안전해요.
+⠀
+👉 암호화는 받는 사람의 공개키로, 전자서명은 내 개인키로!
+⠀
+⠀
+🇺🇸 Why is RSA secure?
+⠀
+RSA is public-key cryptography: anyone can encrypt with the public key, but only the private key decrypts.
+n = p × q can be public, because factoring a huge n back into p and q is extremely hard.
+⠀
+👉 Encrypt with the receiver's public key, sign with your own private key!
+⠀
+⠀
+🇲🇳 RSA яагаад аюулгүй вэ?
+⠀
+RSA бол нийтийн түлхүүрээр шифрлэж, зөвхөн хувийн түлхүүрээр тайлдаг нийтийн түлхүүрийн шифрлэлт.
+n = p × q-г нийтэлж болно, учир нь их n-ийг p, q болгон анхны үржигдэхүүнд задлах маш хэцүү.
+⠀
+👉 Шифрлэхдээ хүлээн авагчийн нийтийн түлхүүр, гарын үсэг зурахдаа өөрийн хувийн түлхүүр!
+⠀
+⠀
+✅ 어제 퀴즈 정답: ③ 다형성 — 부모 타입으로 불러도 실제 객체가 오버라이딩한 메서드가 실행돼요.
+💬 마지막 장 퀴즈 정답은 댓글로! · Answer the quiz in the comments · Хариултаа коммент дээр
+🔖 저장해두고 시험 전에 다시 보기
+⠀
+#CSlenlab #컴공lenlab #개발공부lenlab #CRYPTOlenlab #RSAlenlab
