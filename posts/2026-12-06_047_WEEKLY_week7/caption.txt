@@ -1,0 +1,29 @@
+🇰🇷 7주차 개념 6개, 다 기억나요?
+⠀
+이번 주에 배운 6개 개념(집합과 연산, 교착상태 4가지 조건, 변조 AM·FM·PM, Word2Vec, OOP 4대 특징, RSA 원리)을
+한 장 치트시트와 퀴즈 5문제로 복습해요.
+⠀
+👉 제일 헷갈리는 것: 암호화는 받는 사람의 공개키로, 전자서명은 내 개인키로 해요!
+⠀
+⠀
+🇺🇸 Week 7 review — do you still remember all 6 concepts?
+⠀
+This week's 6 concepts (sets and operations, the four deadlock conditions, AM·FM·PM modulation, Word2Vec, the four pillars of OOP, how RSA works)
+in one cheat sheet and 5 quiz questions.
+⠀
+👉 Most confused: encrypt with the receiver's public key, but sign with your own private key!
+⠀
+⠀
+🇲🇳 7-р долоо хоногийн 6 ойлголтоо санаж байна уу?
+⠀
+Энэ долоо хоногийн 6 ойлголт (олонлог ба үйлдэл, түгжрэлийн 4 нөхцөл, AM·FM·PM модуляц, Word2Vec, ООП-ын 4 зарчим, RSA-ийн зарчим)-ыг
+нэг товч тойм болон 5 асуултаар давтъя.
+⠀
+👉 Хамгийн их андуурдаг: хүлээн авагчийн нийтийн түлхүүрээр шифрлэж, өөрийн хувийн түлхүүрээр гарын үсэг зурна!
+⠀
+⠀
+✅ 어제 퀴즈 정답: ③ Bob의 공개키 — 받는 사람의 공개키로 잠그면 Bob의 개인키로만 열 수 있어요.
+💬 몇 문제 맞혔는지 댓글로! · How many did you get? · Хэдийг нь зөв хариулсан бэ?
+🔖 저장해두고 시험 전에 다시 보기
+⠀
+#CSlenlab #컴공lenlab #개발공부lenlab #WEEKLYlenlab #Week7lenlab

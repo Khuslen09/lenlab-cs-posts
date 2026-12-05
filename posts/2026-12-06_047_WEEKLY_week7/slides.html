@@ -1,0 +1,117 @@
+<!-- #047 WEEKLY · Week 7 review — body only; build.py wraps it with templates/card-template.html -->
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · WEEKLY</div><div class="meta">#047 · 2026.12.06</div></header>
+  <main class="center">
+    <div><div class="lang">EN</div><div style="font-family:JBM;font-weight:700;font-size:64px;line-height:1.15">Week 7 <span class="blue">Review</span></div></div>
+    <div><div class="lang">KO</div><div style="font-size:84px;font-weight:800;line-height:1.22;letter-spacing:-.03em">이번 주 <span class="blue">6개 개념</span>,<br><span class="cyan">다 기억나?</span></div></div>
+    <div><div class="lang">MN</div><div style="font-size:40px;line-height:1.4;color:var(--mute)">Энэ долоо хоногийн 6 ойлголтоо<br>бүгдийг нь санаж байна уу?</div></div>
+    <div><span class="mono cyan" style="display:inline-block;border:3px solid var(--cyan);border-radius:18px;padding:12px 26px;font-size:34px;font-weight:700;letter-spacing:.14em">WEEK 7 · QUIZ ×5</span></div>
+  </main>
+  <footer><div class="handle">01 / 08</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · WEEKLY</div><div class="meta">02 / 08</div></header>
+  <main style="gap:8px">
+    <div><div style="font-size:56px;font-weight:800;letter-spacing:-.03em">7주차 치트시트</div><div class="en" style="margin-top:4px">Cheat sheet · Товч тойм</div></div>
+    <div class="panel" style="padding:12px 32px"><div style="font-size:30px;font-weight:700"><span class="cyan mono">DISC</span>&nbsp; 집합과 연산</div><div style="font-size:27px;margin-top:4px;color:var(--mute)">합집합 ∪ · 교집합 ∩ · 차집합 − · 여집합</div><div class="en" style="font-size:22px">Union · intersection · difference · complement</div></div>
+    <div class="panel" style="padding:12px 32px"><div style="font-size:30px;font-weight:700"><span class="cyan mono">OS</span>&nbsp; 교착상태 4가지 조건</div><div style="font-size:27px;margin-top:4px;color:var(--mute)">상호 배제·점유 대기·비선점·순환 대기 <span class="blue">모두</span> 성립</div><div class="en" style="font-size:22px">All four must hold at the same time</div></div>
+    <div class="panel" style="padding:12px 32px"><div style="font-size:30px;font-weight:700"><span class="cyan mono">COMM</span>&nbsp; 변조 AM·FM·PM</div><div style="font-size:27px;margin-top:4px;color:var(--mute)">반송파의 진폭 · 주파수 · 위상 중 하나를 바꿈</div><div class="en" style="font-size:22px">Change the carrier's amplitude, frequency or phase</div></div>
+    <div class="panel" style="padding:12px 32px"><div style="font-size:30px;font-weight:700"><span class="cyan mono">NLP</span>&nbsp; Word2Vec</div><div style="font-size:27px;margin-top:4px;color:var(--mute)">주변 단어를 맞히며 단어 벡터를 학습</div><div class="en" style="font-size:22px">Learns word vectors by predicting nearby words</div></div>
+    <div class="panel" style="padding:12px 32px"><div style="font-size:30px;font-weight:700"><span class="cyan mono">OOP</span>&nbsp; OOP 4대 특징</div><div style="font-size:27px;margin-top:4px;color:var(--mute)">추상화 · 캡슐화 · 상속 · 다형성</div><div class="en" style="font-size:22px">Abstraction · encapsulation · inheritance · polymorphism</div></div>
+    <div class="panel" style="padding:12px 32px"><div style="font-size:30px;font-weight:700"><span class="cyan mono">CRYPTO</span>&nbsp; RSA 원리</div><div style="font-size:27px;margin-top:4px;color:var(--mute)">공개키로 암호화, 개인키로 복호화 · 근거는 소인수분해</div><div class="en" style="font-size:22px">Public key encrypts, private key decrypts · factoring is hard</div></div>
+  </main>
+  <footer><div class="handle">#047</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · WEEKLY</div><div class="meta">03 / 08</div></header>
+  <main class="center" style="gap:26px">
+    <div class="lang" style="font-size:26px">QUIZ 1 / 5 · DISC · 4지선다</div>
+    <div style="font-size:56px;font-weight:800;line-height:1.3;letter-spacing:-.03em">Python에서 <span class="cyan">A − B</span>를<br>출력하면?</div>
+    <div class="panel" style="background:var(--code);padding:28px 34px;text-align:left">
+<pre class="mono" style="font-size:32px;line-height:1.6;color:var(--white)">A = {<span class="cyan">1</span>, <span class="cyan">2</span>, <span class="cyan">3</span>}
+B = {<span class="cyan">2</span>, <span class="cyan">3</span>, <span class="cyan">4</span>}
+print(A - B)</pre>
+    </div>
+    <div><div class="en">What does this code print?</div><div class="mn">Энэ код юу хэвлэх вэ?</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px"><div class="panel mono" style="padding:24px 30px;font-size:34px;border-radius:20px"><span class="cyan" style="font-weight:700">①</span>&nbsp; {1}</div><div class="panel mono" style="padding:24px 30px;font-size:34px;border-radius:20px"><span class="cyan" style="font-weight:700">②</span>&nbsp; {4}</div><div class="panel mono" style="padding:24px 30px;font-size:34px;border-radius:20px"><span class="cyan" style="font-weight:700">③</span>&nbsp; {2, 3}</div><div class="panel mono" style="padding:24px 30px;font-size:34px;border-radius:20px"><span class="cyan" style="font-weight:700">④</span>&nbsp; {1, 4}</div></div>
+  </main>
+  <footer><div class="handle">#047</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · WEEKLY</div><div class="meta">04 / 08</div></header>
+  <main class="center" style="gap:26px">
+    <div class="lang" style="font-size:26px">QUIZ 2 / 5 · OS · 4지선다</div>
+    <div style="font-size:52px;font-weight:800;line-height:1.3;letter-spacing:-.03em">자원에 번호를 매겨 <span class="cyan">오름차순으로만</span><br>요청하게 하면 깨지는 조건은?</div>
+    <div><div class="en">Number all resources and request them only in increasing order. Which condition breaks?</div><div class="mn">Нөөцийг дугаарлаж, зөвхөн өсөх дарааллаар хүсвэл аль нөхцөл эвдрэх вэ?</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;text-align:left">
+      <div class="panel" style="padding:20px 24px;border-radius:20px"><div style="font-size:32px;font-weight:700"><span class="cyan">①</span> 상호 배제</div><div class="en" style="font-size:22px;margin-top:6px">Mutual exclusion</div><div class="mn" style="font-size:22px">Харилцан үгүйсгэл</div></div>
+      <div class="panel" style="padding:20px 24px;border-radius:20px"><div style="font-size:32px;font-weight:700"><span class="cyan">②</span> 점유 대기</div><div class="en" style="font-size:22px;margin-top:6px">Hold and wait</div><div class="mn" style="font-size:22px">Барьж байгаад хүлээх</div></div>
+      <div class="panel" style="padding:20px 24px;border-radius:20px"><div style="font-size:32px;font-weight:700"><span class="cyan">③</span> 비선점</div><div class="en" style="font-size:22px;margin-top:6px">No preemption</div><div class="mn" style="font-size:22px">Хүчээр булааж болохгүй</div></div>
+      <div class="panel" style="padding:20px 24px;border-radius:20px"><div style="font-size:32px;font-weight:700"><span class="cyan">④</span> 순환 대기</div><div class="en" style="font-size:22px;margin-top:6px">Circular wait</div><div class="mn" style="font-size:22px">Тойрог хүлээлт</div></div>
+    </div>
+  </main>
+  <footer><div class="handle">#047</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · WEEKLY</div><div class="meta">05 / 08</div></header>
+  <main class="center" style="gap:26px">
+    <div class="lang" style="font-size:26px">QUIZ 3 / 5 · MIX · 짝 맞추기</div>
+    <div style="font-size:56px;font-weight:800;line-height:1.3;letter-spacing:-.03em">개념과 설명의 짝이<br><span class="cyan">틀린</span> 것은?</div>
+    <div><div class="en">Which pair does NOT match?</div><div class="mn">Буруу хослолыг ол.</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;text-align:left">
+      <div class="panel" style="padding:20px 24px;border-radius:20px"><div style="font-size:29px;font-weight:700">① AM — 진폭을 바꿈</div><div class="en" style="font-size:21px;margin-top:6px">AM — changes amplitude</div><div class="mn" style="font-size:21px">AM — далайцыг өөрчилнө</div></div>
+      <div class="panel" style="padding:20px 24px;border-radius:20px"><div style="font-size:29px;font-weight:700">② Skip-gram — 중심 → 주변</div><div class="en" style="font-size:21px;margin-top:6px">Center word → context</div><div class="mn" style="font-size:21px">Төв үгээс хүрээлэх үгс</div></div>
+      <div class="panel" style="padding:20px 24px;border-radius:20px"><div style="font-size:29px;font-weight:700">③ 오버로딩 — 실행 시점</div><div class="en" style="font-size:21px;margin-top:6px">Overloading — runtime</div><div class="mn" style="font-size:21px">Overload — ажиллах үед</div></div>
+      <div class="panel" style="padding:20px 24px;border-radius:20px"><div style="font-size:29px;font-weight:700">④ FM — 잡음에 강함</div><div class="en" style="font-size:21px;margin-top:6px">FM — resists noise</div><div class="mn" style="font-size:21px">FM — шуугианд тэсвэртэй</div></div>
+    </div>
+  </main>
+  <footer><div class="handle">#047</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · WEEKLY</div><div class="meta">06 / 08</div></header>
+  <main class="center" style="gap:26px">
+    <div class="lang" style="font-size:26px">QUIZ 4 / 5 · CRYPTO · O / X</div>
+    <div style="font-size:56px;font-weight:800;line-height:1.3;letter-spacing:-.03em">RSA 전자서명은 보내는 사람의<br><span class="cyan">개인키</span>로 만든다.</div>
+    <div><div class="en">An RSA digital signature is made with the sender's private key.</div><div class="mn">RSA тоон гарын үсгийг илгээгчийн хувийн түлхүүрээр үүсгэдэг.</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:10px">
+      <div style="border:3px solid var(--blue);border-radius:28px;height:200px;display:flex;align-items:center;justify-content:center;font-size:130px;font-weight:800;color:var(--blue)">O</div>
+      <div style="border:3px solid var(--cyan);border-radius:28px;height:200px;display:flex;align-items:center;justify-content:center;font-size:130px;font-weight:800;color:var(--cyan)">X</div>
+    </div>
+  </main>
+  <footer><div class="handle">#047</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · WEEKLY</div><div class="meta">07 / 08</div></header>
+  <main class="center" style="gap:26px">
+    <div class="lang" style="font-size:26px">QUIZ 5 / 5 · AI · 4지선다 · 5주차</div>
+    <div style="font-size:56px;font-weight:800;line-height:1.3;letter-spacing:-.03em"><span class="cyan">정답(라벨) 없이</span> 비슷한 데이터끼리<br>묶는 학습 방식은?</div>
+    <div><div class="en">Which type of learning groups similar data without labels?</div><div class="mn">Шошгогүй өгөгдлийг төстэйгээр нь бүлэглэдэг сургалт аль нь вэ?</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;text-align:left">
+      <div class="panel" style="padding:20px 24px;border-radius:20px"><div style="font-size:32px;font-weight:700"><span class="cyan">①</span> 지도 학습</div><div class="en" style="font-size:22px;margin-top:6px">Supervised learning</div><div class="mn" style="font-size:22px">Хяналттай сургалт</div></div>
+      <div class="panel" style="padding:20px 24px;border-radius:20px"><div style="font-size:32px;font-weight:700"><span class="cyan">②</span> 비지도 학습</div><div class="en" style="font-size:22px;margin-top:6px">Unsupervised learning</div><div class="mn" style="font-size:22px">Хяналтгүй сургалт</div></div>
+      <div class="panel" style="padding:20px 24px;border-radius:20px"><div style="font-size:32px;font-weight:700"><span class="cyan">③</span> 강화 학습</div><div class="en" style="font-size:22px;margin-top:6px">Reinforcement learning</div><div class="mn" style="font-size:22px">Бататгах сургалт</div></div>
+      <div class="panel" style="padding:20px 24px;border-radius:20px"><div style="font-size:32px;font-weight:700"><span class="cyan">④</span> 회귀</div><div class="en" style="font-size:22px;margin-top:6px">Regression</div><div class="mn" style="font-size:22px">Регресс</div></div>
+    </div>
+  </main>
+  <footer><div class="handle">#047</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · WEEKLY</div><div class="meta">08 / 08</div></header>
+  <main style="gap:18px">
+    <div><div style="font-size:60px;font-weight:800;letter-spacing:-.03em">정답 확인</div><div class="en" style="margin-top:6px">Answers · Хариулт</div></div>
+    <div class="panel" style="padding:20px 32px;display:flex;align-items:center;gap:24px"><div class="mono" style="font-size:24px;color:var(--mute);width:56px">Q1</div><div class="cyan" style="font-size:34px;font-weight:800;min-width:250px">① {1}</div><div style="font-size:27px;color:var(--mute)">A에만 있는 원소</div></div>
+    <div class="panel" style="padding:20px 32px;display:flex;align-items:center;gap:24px"><div class="mono" style="font-size:24px;color:var(--mute);width:56px">Q2</div><div class="cyan" style="font-size:34px;font-weight:800;min-width:250px">④ 순환 대기</div><div style="font-size:27px;color:var(--mute)">한 방향 요청 → 원이 안 생김</div></div>
+    <div class="panel" style="padding:20px 32px;display:flex;align-items:center;gap:24px"><div class="mono" style="font-size:24px;color:var(--mute);width:56px">Q3</div><div class="cyan" style="font-size:34px;font-weight:800;min-width:250px">③</div><div style="font-size:27px;color:var(--mute)">오버로딩은 컴파일 시점</div></div>
+    <div class="panel" style="padding:20px 32px;display:flex;align-items:center;gap:24px"><div class="mono" style="font-size:24px;color:var(--mute);width:56px">Q4</div><div class="cyan" style="font-size:34px;font-weight:800;min-width:250px">O</div><div style="font-size:27px;color:var(--mute)">서명은 개인키, 검증은 공개키</div></div>
+    <div class="panel" style="padding:20px 32px;display:flex;align-items:center;gap:24px"><div class="mono" style="font-size:24px;color:var(--mute);width:56px">Q5</div><div class="cyan" style="font-size:34px;font-weight:800;min-width:250px">② 비지도 학습</div><div style="font-size:27px;color:var(--mute)">라벨 없이 군집화</div></div>
+    <div style="margin-top:auto"><div style="font-size:32px;font-weight:700">⚠️ 제일 헷갈리는 것: 암호화는 <span class="blue">받는 사람 공개키</span>, 서명은 내 개인키</div><div class="en" style="margin-top:4px">Most confused: encrypt with the receiver's public key, sign with your own private key.</div><div class="mn">Хамгийн их андуурдаг: хүлээн авагчийн нийтийн түлхүүрээр шифрлэж, өөрийн хувийн түлхүүрээр гарын үсэг зурна.</div></div>
+  </main>
+  <footer><div class="handle">🔖 Save · 저장 · Хадгалах</div>{LOGO}</footer>
+</section>
