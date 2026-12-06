@@ -1,0 +1,123 @@
+<!-- #048 DS · Hash Table & Collisions — body only; build.py wraps it with templates/card-template.html -->
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · DS</div><div class="meta">#048 · 2026.12.07</div></header>
+  <main class="center">
+    <div><div class="lang">EN</div><div style="font-family:JBM;font-weight:700;font-size:64px;line-height:1.15">Hash Table <span class="blue">&amp;</span> Collisions</div></div>
+    <div><div class="lang">KO</div><div style="font-size:84px;font-weight:800;line-height:1.22;letter-spacing:-.03em"><span class="blue">해시 테이블</span>,<br><span class="cyan">충돌</span>나면 어떻게 해?</div></div>
+    <div><div class="lang">MN</div><div style="font-size:40px;line-height:1.4;color:var(--mute)">Хэш хүснэгтэд мөргөлдөөн гарвал<br>яаж шийдэх вэ?</div></div>
+  </main>
+  <footer><div class="handle">01 / 06</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · DS</div><div class="meta">02 / 06</div></header>
+  <main>
+    <div><div style="font-size:60px;font-weight:800;letter-spacing:-.03em">한 줄 정의</div><div class="en" style="margin-top:6px">Definition · Тодорхойлолт</div></div>
+    <div class="panel" style="border-left:6px solid var(--blue)">
+      <div class="mono blue" style="font-size:26px;font-weight:700;letter-spacing:.08em;margin-bottom:12px">HASH TABLE · 해시 테이블 · ХЭШ ХҮСНЭГТ</div>
+      <div style="font-size:36px;line-height:1.5;margin-bottom:12px">키를 <b class="blue">해시 함수</b>로 배열 인덱스로 바꿔 값을 저장하고 찾는 자료구조</div>
+      <div class="en">Maps a key to an array index with a hash function.</div>
+      <div class="mn">Түлхүүрийг хэш функцээр массивын индекс болгодог бүтэц.</div>
+    </div>
+    <div class="panel" style="border-left:6px solid var(--cyan)">
+      <div class="mono cyan" style="font-size:26px;font-weight:700;letter-spacing:.08em;margin-bottom:12px">COLLISION · 충돌 · МӨРГӨЛДӨӨН</div>
+      <div style="font-size:36px;line-height:1.5;margin-bottom:12px">서로 다른 키가 <b class="cyan">같은 인덱스</b>로 계산되는 상황</div>
+      <div class="en">Two different keys land on the same index.</div>
+      <div class="mn">Өөр түлхүүрүүд ижил индекс дээр таарах үе.</div>
+    </div>
+    <div style="margin-top:auto">
+      <div style="font-size:34px;font-weight:700">해결법 2가지 = <span class="blue">체이닝</span> · <span class="cyan">개방 주소법</span></div>
+      <div class="en" style="margin-top:6px">Two fixes: separate chaining · open addressing</div>
+    </div>
+  </main>
+  <footer><div class="handle">#048</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · DS</div><div class="meta">03 / 06</div></header>
+  <main style="gap:24px">
+    <div>
+      <div style="font-size:56px;font-weight:800;letter-spacing:-.03em;line-height:1.25">3번 사물함이 이미 찼다면?</div>
+      <div class="en" style="margin-top:8px">What if locker 3 is already taken?</div>
+      <div class="mn">3-р шүүгээ аль хэдийн дүүрсэн бол?</div>
+    </div>
+    <div class="panel" style="background:var(--code);padding:20px 32px;text-align:center"><div class="mono" style="font-size:29px;font-weight:700">h(k) = k % 7</div><div class="mono" style="font-size:25px;color:var(--mute);margin-top:6px">10 → 3 &nbsp; 24 → 3 &nbsp; 17 → 3</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px">
+      <div class="panel" style="padding:24px 26px;border-top:6px solid var(--blue)"><div class="blue" style="font-size:32px;font-weight:800">체이닝</div><div class="mono" style="font-size:21px;color:var(--mute);margin-bottom:12px">Separate chaining</div>
+<div style="display:flex;align-items:center;gap:10px;height:52px"><div class="mono" style="width:26px;font-size:24px;color:var(--mute)">0</div><div style="width:86px;height:45px;border:2px solid var(--line);border-radius:10px"></div></div>
+<div style="display:flex;align-items:center;gap:10px;height:52px"><div class="mono" style="width:26px;font-size:24px;color:var(--mute)">1</div><div style="width:86px;height:45px;border:2px solid var(--line);border-radius:10px"></div></div>
+<div style="display:flex;align-items:center;gap:10px;height:52px"><div class="mono" style="width:26px;font-size:24px;color:var(--mute)">2</div><div style="width:86px;height:45px;border:2px solid var(--line);border-radius:10px"></div></div>
+<div style="display:flex;align-items:center;gap:10px;height:52px"><div class="mono" style="width:26px;font-size:24px;color:var(--mute)">3</div><div class="mono" style="width:86px;height:45px;border:2px solid var(--blue);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:27px;font-weight:700">10</div><div style="font-size:24px;color:var(--mute)">→</div><div class="mono" style="width:86px;height:45px;border:2px solid var(--blue);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:27px;font-weight:700">24</div><div style="font-size:24px;color:var(--mute)">→</div><div class="mono" style="width:86px;height:45px;border:2px solid var(--blue);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:27px;font-weight:700">17</div></div>
+<div style="display:flex;align-items:center;gap:10px;height:52px"><div class="mono" style="width:26px;font-size:24px;color:var(--mute)">4</div><div style="width:86px;height:45px;border:2px solid var(--line);border-radius:10px"></div></div>
+<div style="display:flex;align-items:center;gap:10px;height:52px"><div class="mono" style="width:26px;font-size:24px;color:var(--mute)">5</div><div style="width:86px;height:45px;border:2px solid var(--line);border-radius:10px"></div></div>
+<div style="display:flex;align-items:center;gap:10px;height:52px"><div class="mono" style="width:26px;font-size:24px;color:var(--mute)">6</div><div style="width:86px;height:45px;border:2px solid var(--line);border-radius:10px"></div></div>
+<div style="font-size:26px;font-weight:700;margin-top:14px">같은 칸에 줄줄이 연결</div><div class="en" style="font-size:22px">Link them in one slot</div><div class="mn" style="font-size:22px">Нэг нүдэнд гинжлэн холбоно</div></div>
+      <div class="panel" style="padding:24px 26px;border-top:6px solid var(--cyan)"><div class="cyan" style="font-size:32px;font-weight:800">개방 주소법 (선형 탐사)</div><div class="mono" style="font-size:21px;color:var(--mute);margin-bottom:12px">Linear probing</div>
+<div style="display:flex;align-items:center;gap:10px;height:52px"><div class="mono" style="width:26px;font-size:24px;color:var(--mute)">0</div><div style="width:86px;height:45px;border:2px solid var(--line);border-radius:10px"></div></div>
+<div style="display:flex;align-items:center;gap:10px;height:52px"><div class="mono" style="width:26px;font-size:24px;color:var(--mute)">1</div><div style="width:86px;height:45px;border:2px solid var(--line);border-radius:10px"></div></div>
+<div style="display:flex;align-items:center;gap:10px;height:52px"><div class="mono" style="width:26px;font-size:24px;color:var(--mute)">2</div><div style="width:86px;height:45px;border:2px solid var(--line);border-radius:10px"></div></div>
+<div style="display:flex;align-items:center;gap:10px;height:52px"><div class="mono" style="width:26px;font-size:24px;color:var(--mute)">3</div><div class="mono" style="width:86px;height:45px;border:2px solid var(--cyan);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:27px;font-weight:700">10</div></div>
+<div style="display:flex;align-items:center;gap:10px;height:52px"><div class="mono" style="width:26px;font-size:24px;color:var(--mute)">4</div><div class="mono" style="width:86px;height:45px;border:2px solid var(--cyan);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:27px;font-weight:700">24</div></div>
+<div style="display:flex;align-items:center;gap:10px;height:52px"><div class="mono" style="width:26px;font-size:24px;color:var(--mute)">5</div><div class="mono" style="width:86px;height:45px;border:2px solid var(--cyan);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:27px;font-weight:700">17</div></div>
+<div style="display:flex;align-items:center;gap:10px;height:52px"><div class="mono" style="width:26px;font-size:24px;color:var(--mute)">6</div><div style="width:86px;height:45px;border:2px solid var(--line);border-radius:10px"></div></div>
+<div style="font-size:26px;font-weight:700;margin-top:14px">다음 빈칸을 찾아 이동</div><div class="en" style="font-size:22px">Move to the next empty slot</div><div class="mn" style="font-size:22px">Дараагийн хоосон нүд рүү шилжинэ</div></div>
+    </div>
+  </main>
+  <footer><div class="handle">#048</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · DS</div><div class="meta">04 / 06</div></header>
+  <main>
+    <div><div style="font-size:56px;font-weight:800;letter-spacing:-.03em">Python으로 체이닝 구현</div><div class="en" style="margin-top:6px">Separate chaining in Python · Python-оор гинжлэх</div></div>
+    <div class="panel" style="background:var(--code);padding:30px 38px">
+<pre class="mono" style="font-variant-ligatures:none;font-size:26px;line-height:1.5;color:var(--white)">table = [[] <span class="blue">for</span> _ <span class="blue">in</span> range(7)]
+<span class="blue">def</span> put(key, value):
+    bucket = table[key % 7]
+    <span class="blue">for</span> pair <span class="blue">in</span> bucket:
+        <span class="blue">if</span> pair[0] == key:
+            pair[1] = value
+            <span class="blue">return</span>
+    bucket.append([key, value])
+
+put(10, <span class="cyan">"kim"</span>); put(24, <span class="cyan">"lee"</span>)
+print(table[3])
+<span style="color:var(--dim)"># [[10, 'kim'], [24, 'lee']]</span></pre>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:18px">
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">①</span> <b>key % 7</b>이 해시 함수, 리스트 한 칸이 버킷</div><div class="mn" style="margin-left:40px;font-size:25px">EN: key % 7 picks the bucket · MN: key % 7 нь нүдийг сонгоно</div></div>
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">②</span> 같은 키면 <b>값만 교체</b>, 다른 키면 뒤에 추가</div><div class="mn" style="margin-left:40px;font-size:25px">EN: Same key updates, new key appends<br>MN: Ижил түлхүүр бол утгыг солино, шинэ бол нэмнэ</div></div>
+    </div>
+  </main>
+  <footer><div class="handle">#048</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · DS</div><div class="meta">05 / 06</div></header>
+  <main style="gap:20px">
+    <div><div style="font-size:56px;font-weight:800;letter-spacing:-.03em">여기서 꼭 헷갈린다</div><div class="en" style="margin-top:6px">Check points · Анхаарах зүйлс</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">01</span>&nbsp; 항상 O(1)은 아님 <span class="en" style="font-size:24px;font-weight:500">· Average vs Worst</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">탐색 평균 <b>O(1)</b>, 충돌이 몰리면 최악 <b class="cyan">O(n)</b></div><div class="mn" style="font-size:24px">Хайлт дунджаар O(1), хамгийн муудаа O(n)</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">02</span>&nbsp; 적재율 = 데이터 수 ÷ 칸 수 <span class="en" style="font-size:24px;font-weight:500">· Load Factor</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">높을수록 충돌 증가 → 테이블을 키우고 <b>재해싱</b></div><div class="mn" style="font-size:24px">Дүүргэлт өндөр бол хүснэгтийг томруулж дахин хэшлэнэ</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">03</span>&nbsp; 선형 탐사의 약점 <span class="en" style="font-size:24px;font-weight:500">· Clustering</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">찬 칸이 뭉치는 <b>군집화</b> → 빈칸 찾기가 느려짐</div><div class="mn" style="font-size:24px">Дүүрсэн нүд бөөгнөрвөл хоосон нүд хайх нь удааширна</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">04</span>&nbsp; 개방 주소법의 삭제 <span class="en" style="font-size:24px;font-weight:500">· Tombstone</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">그냥 비우면 탐색이 끊김 → <b>삭제 표시</b>를 남김</div><div class="mn" style="font-size:24px">Шууд хоослохгүй, устгасан тэмдэг үлдээнэ</div></div>
+  </main>
+  <footer><div class="handle">#048</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · DS</div><div class="meta">06 / 06</div></header>
+  <main class="center" style="gap:28px">
+    <div class="lang" style="font-size:26px">QUIZ · 4지선다</div>
+    <div style="font-size:54px;font-weight:800;line-height:1.3;letter-spacing:-.03em">크기 5인 빈 해시 테이블에<br>7, 12, 3을 순서대로 넣으면<br><span class="cyan">3</span>이 저장되는 인덱스는?</div>
+    <div class="panel" style="background:var(--code);padding:20px 32px"><div class="mono" style="font-size:30px;font-weight:700">h(k) = k % 5</div><div style="font-size:26px;color:var(--mute);margin-top:4px">충돌 시 선형 탐사 (+1칸) · Linear probing</div></div>
+    <div><div class="en" style="font-size:28px">Insert 7, 12, 3 into an empty table of size 5. Which index holds 3?</div><div class="mn" style="font-size:26px">5 нүдтэй хоосон хүснэгтэд 7, 12, 3-ыг дарааллаар нь хийвэл 3 аль индекст хадгалагдах вэ?</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+      <div class="panel" style="padding:26px;border-radius:20px;text-align:center;font-size:44px;font-weight:800">① <span class="mono">0</span></div>
+      <div class="panel" style="padding:26px;border-radius:20px;text-align:center;font-size:44px;font-weight:800">② <span class="mono">2</span></div>
+      <div class="panel" style="padding:26px;border-radius:20px;text-align:center;font-size:44px;font-weight:800">③ <span class="mono">3</span></div>
+      <div class="panel" style="padding:26px;border-radius:20px;text-align:center;font-size:44px;font-weight:800">④ <span class="mono">4</span></div>
+    </div>
+    <div><div style="font-size:30px;font-weight:700">💬 댓글로 정답 남기기 · 정답은 내일 스토리</div><div class="mn" style="margin-top:4px">Answer in the comments · Хариултаа коммент дээр үлдээгээрэй</div></div>
+  </main>
+  <footer><div class="handle">🔖 Save · 저장 · Хадгалах</div>{LOGO}</footer>
+</section>

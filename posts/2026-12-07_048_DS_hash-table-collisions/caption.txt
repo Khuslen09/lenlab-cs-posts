@@ -1,0 +1,29 @@
+🇰🇷 해시 테이블, 충돌나면 어떻게 해?
+⠀
+해시 테이블은 키를 해시 함수로 배열 인덱스로 바꿔서 값을 저장하고 찾는 자료구조예요.
+서로 다른 키가 같은 인덱스로 계산되면 충돌이고, 체이닝이나 개방 주소법으로 해결해요.
+⠀
+👉 체이닝은 같은 칸에 연결, 개방 주소법은 다른 빈칸으로! 탐색은 평균 O(1), 최악 O(n)이에요.
+⠀
+⠀
+🇺🇸 Hash table collisions — how do you handle them?
+⠀
+A hash table uses a hash function to turn a key into an array index, then stores and finds the value there.
+When different keys land on the same index, that is a collision, solved by separate chaining or open addressing.
+⠀
+👉 Chaining links items in the same slot, open addressing finds another empty slot. Search is O(1) on average, O(n) at worst.
+⠀
+⠀
+🇲🇳 Хэш хүснэгтэд мөргөлдөөн гарвал яаж шийдэх вэ?
+⠀
+Хэш хүснэгт бол түлхүүрийг хэш функцээр массивын индекс болгож, утгыг хадгалж хайдаг өгөгдлийн бүтэц.
+Өөр түлхүүрүүд ижил индекс дээр таарвал мөргөлдөөн гарах ба гинжлэх эсвэл нээлттэй хаяглалтаар шийднэ.
+⠀
+👉 Гинжлэх нь нэг нүдэнд холбоно, нээлттэй хаяглалт нь өөр хоосон нүд хайна. Хайлт дунджаар O(1), хамгийн муудаа O(n).
+⠀
+⠀
+✅ 어제 복습 퀴즈 정답: ① ④ ③ O ② — 전자서명은 내 개인키로 하고, 검증은 공개키로 해요.
+💬 마지막 장 퀴즈 정답은 댓글로! · Answer the quiz in the comments · Хариултаа коммент дээр
+🔖 저장해두고 시험 전에 다시 보기
+⠀
+#CSlenlab #컴공lenlab #개발공부lenlab #DSlenlab #HashTablelenlab
