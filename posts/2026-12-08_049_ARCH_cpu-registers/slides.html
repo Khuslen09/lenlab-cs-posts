@@ -1,0 +1,108 @@
+<!-- #049 ARCH · Types of CPU registers — body only; build.py wraps it with templates/card-template.html -->
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · ARCH</div><div class="meta">#049 · 2026.12.08</div></header>
+  <main class="center">
+    <div><div class="lang">EN</div><div style="font-family:JBM;font-weight:700;font-size:64px;line-height:1.15">Types of <span class="blue">CPU Registers</span></div></div>
+    <div><div class="lang">KO</div><div style="font-size:84px;font-weight:800;line-height:1.22;letter-spacing:-.03em">PC, IR, MAR, MBR…<br><span class="blue">레지스터</span>마다<br><span class="cyan">뭘 저장</span>할까?</div></div>
+    <div><div class="lang">MN</div><div style="font-size:40px;line-height:1.4;color:var(--mute)">CPU-ийн регистрүүд —<br>тус бүр юу хадгалдаг вэ?</div></div>
+  </main>
+  <footer><div class="handle">01 / 06</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · ARCH</div><div class="meta">02 / 06</div></header>
+  <main style="gap:20px">
+    <div><div style="font-size:60px;font-weight:800;letter-spacing:-.03em">한 줄 정의</div><div class="en" style="margin-top:6px">Definition · Тодорхойлолт</div></div>
+    <div class="panel" style="border-left:6px solid var(--blue);padding:24px 34px">
+      <div class="mono blue" style="font-size:26px;font-weight:700;letter-spacing:.12em;margin-bottom:8px">REGISTER · 레지스터</div>
+      <div style="font-size:36px;line-height:1.4;margin-bottom:6px">CPU 안의 작고 <b class="blue">가장 빠른</b> 임시 저장 공간</div>
+      <div class="en" style="font-size:27px">Tiny, fastest temporary storage inside the CPU.</div>
+      <div class="mn" style="font-size:26px">CPU доторх хамгийн хурдан, жижиг түр санах ой.</div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+      <div class="panel" style="padding:13px 24px;border-radius:18px"><div style="font-size:24px;color:var(--mute)"><span class="mono cyan" style="font-size:30px;font-weight:700">PC</span>&nbsp; 프로그램 카운터</div><div style="font-size:30px;margin-top:4px"><b>다음</b> 명령어의 주소</div><div class="en" style="font-size:23px">Next instruction address</div><div class="mn" style="font-size:23px">Дараагийн зааврын хаяг</div></div>
+      <div class="panel" style="padding:13px 24px;border-radius:18px"><div style="font-size:24px;color:var(--mute)"><span class="mono cyan" style="font-size:30px;font-weight:700">IR</span>&nbsp; 명령어 레지스터</div><div style="font-size:30px;margin-top:4px"><b>현재</b> 명령어 자체</div><div class="en" style="font-size:23px">Current instruction</div><div class="mn" style="font-size:23px">Одоогийн заавар</div></div>
+      <div class="panel" style="padding:13px 24px;border-radius:18px"><div style="font-size:24px;color:var(--mute)"><span class="mono cyan" style="font-size:30px;font-weight:700">MAR</span>&nbsp; 메모리 주소 레지스터</div><div style="font-size:30px;margin-top:4px">접근할 메모리 <b>주소</b></div><div class="en" style="font-size:23px">Memory address to access</div><div class="mn" style="font-size:23px">Хандах санах ойн хаяг</div></div>
+      <div class="panel" style="padding:13px 24px;border-radius:18px"><div style="font-size:24px;color:var(--mute)"><span class="mono cyan" style="font-size:30px;font-weight:700">MBR</span>&nbsp; 메모리 버퍼 레지스터</div><div style="font-size:30px;margin-top:4px">읽거나 쓸 <b>내용</b></div><div class="en" style="font-size:23px">Data read or to be written</div><div class="mn" style="font-size:23px">Унших, бичих өгөгдөл</div></div>
+      <div class="panel" style="padding:13px 24px;border-radius:18px"><div style="font-size:24px;color:var(--mute)"><span class="mono cyan" style="font-size:30px;font-weight:700">AC</span>&nbsp; 누산기</div><div style="font-size:30px;margin-top:4px"><b>연산 결과</b>를 임시 저장</div><div class="en" style="font-size:23px">Holds ALU results</div><div class="mn" style="font-size:23px">Тооцооллын үр дүн</div></div>
+      <div class="panel" style="padding:13px 24px;border-radius:18px"><div style="font-size:24px;color:var(--mute)"><span class="mono cyan" style="font-size:30px;font-weight:700">FLAGS</span>&nbsp; 상태 레지스터</div><div style="font-size:30px;margin-top:4px">0·음수·올림수 <b>상태</b></div><div class="en" style="font-size:23px">Zero, negative, carry…</div><div class="mn" style="font-size:23px">Үр дүнгийн төлөв</div></div>
+    </div>
+  </main>
+  <footer><div class="handle">#049</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · ARCH</div><div class="meta">03 / 06</div></header>
+  <main style="gap:22px">
+    <div>
+      <div style="font-size:56px;font-weight:800;letter-spacing:-.03em;line-height:1.25">명령어 인출 = <span class="blue">도서관</span>에서 책 받기</div>
+      <div class="mn" style="margin-top:8px;font-size:25px">Fetch = getting a library book · Номын сангаас ном авахтай адил</div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px">
+      <div class="panel" style="padding:13px 30px;border-radius:18px;border-left:6px solid var(--cyan)"><div class="mono cyan" style="font-size:32px;font-weight:700">① MAR ← PC</div><div style="font-size:29px;color:var(--mute);margin-top:4px">번호표를 <b>신청 쪽지</b>에 옮겨 적기</div><div class="mn" style="font-size:23px">Copy the address to the request slip · Хаягийг захиалгын хуудсанд бичнэ</div></div>
+      <div style="text-align:center;font-size:26px;line-height:1;color:var(--mute)">↓</div>
+      <div class="panel" style="padding:13px 30px;border-radius:18px;border-left:6px solid var(--blue)"><div class="mono " style="font-size:32px;font-weight:700">② MBR ← Memory[MAR]</div><div style="font-size:29px;color:var(--mute);margin-top:4px">그 번호의 책이 <b>창구</b>에 도착</div><div class="mn" style="font-size:23px">The book arrives at the counter · Ном цонхон дээр ирнэ</div></div>
+      <div style="text-align:center;font-size:26px;line-height:1;color:var(--mute)">↓</div>
+      <div class="panel" style="padding:13px 30px;border-radius:18px;border-left:6px solid var(--blue)"><div class="mono " style="font-size:32px;font-weight:700">③ PC ← PC + 1</div><div style="font-size:29px;color:var(--mute);margin-top:4px">번호표를 <b>다음 책</b>으로 넘기기</div><div class="mn" style="font-size:23px">Move on to the next number · Дараагийн дугаар руу шилжинэ</div></div>
+      <div style="text-align:center;font-size:26px;line-height:1;color:var(--mute)">↓</div>
+      <div class="panel" style="padding:13px 30px;border-radius:18px;border-left:6px solid var(--blue)"><div class="mono " style="font-size:32px;font-weight:700">④ IR ← MBR</div><div style="font-size:29px;color:var(--mute);margin-top:4px">창구의 책을 <b>내 책상</b>에 펼치기</div><div class="mn" style="font-size:23px">Open the book on your desk · Номыг ширээн дээрээ нээнэ</div></div>
+    </div>
+    <div style="margin-top:auto;font-size:30px;font-weight:700;text-align:center">메모리로 가는 주소는 항상 <span class="cyan">MAR</span>을 거친다<div class="mn" style="font-size:24px;font-weight:400">Every address goes through MAR · Хаяг бүр MAR-аар дамжина</div></div>
+  </main>
+  <footer><div class="handle">#049</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · ARCH</div><div class="meta">04 / 06</div></header>
+  <main>
+    <div><div style="font-size:56px;font-weight:800;letter-spacing:-.03em">ADD 명령어 하나 따라가기</div><div class="en" style="margin-top:6px">Trace one ADD in Python · Нэг ADD зааврыг дагах</div></div>
+    <div class="panel" style="background:var(--code);padding:30px 34px">
+<pre class="mono" style="font-size:25px;line-height:1.6;color:var(--white)">mem = {100: (<span class="cyan">"ADD"</span>, 200), 200: 7}
+pc, ac = 100, 3
+
+mar = pc          <span style="color:var(--dim)"># Fetch</span>
+mbr = mem[mar]
+pc += 1
+ir = mbr
+mar = ir[1]       <span style="color:var(--dim)"># Execute: 200</span>
+mbr = mem[mar]    <span style="color:var(--dim)"># 7</span>
+ac += mbr
+print(pc, ac)     <span style="color:var(--dim)"># 101 10</span></pre>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:18px">
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">①</span> <b>mar·mbr</b>는 두 번 사용: 명령어 한 번, 데이터 한 번</div><div class="mn" style="margin-left:40px;font-size:26px">EN: MAR and MBR are used twice · MN: MAR, MBR хоёр удаа ашиглагдана</div></div>
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">②</span> <b>ir</b>에는 명령어만, 데이터 7은 들어가지 않음</div><div class="mn" style="margin-left:40px;font-size:26px">EN: IR holds only the instruction · MN: IR зөвхөн заавар хадгална</div></div>
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">③</span> <b>ac</b> = 3 + 7 = 10, 결과는 누산기에</div><div class="mn" style="margin-left:40px;font-size:26px">EN: The result stays in AC · MN: Үр дүн AC-д үлдэнэ</div></div>
+    </div>
+  </main>
+  <footer><div class="handle">#049</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · ARCH</div><div class="meta">05 / 06</div></header>
+  <main style="gap:20px">
+    <div><div style="font-size:56px;font-weight:800;letter-spacing:-.03em">여기서 꼭 헷갈린다</div><div class="en" style="margin-top:6px">Check points · Анхаарах зүйлс</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">01</span>&nbsp; MAR vs MBR <span class="en" style="font-size:24px;font-weight:500">· Address vs Data</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">MAR = <b class="cyan">주소</b> / MBR = 그 주소의 <b>내용</b></div><div class="mn" style="font-size:24px">MAR: хаяг · MBR: тэр хаягийн агуулга</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">02</span>&nbsp; PC vs IR <span class="en" style="font-size:24px;font-weight:500">· Next vs Current</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">PC = <b>다음</b> 명령어의 주소 / IR = <b>현재</b> 명령어 자체</div><div class="mn" style="font-size:24px">PC: дараагийн зааврын хаяг · IR: одоогийн заавар</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">03</span>&nbsp; MBR = MDR <span class="en" style="font-size:24px;font-weight:500">· Same role, two names</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">교재마다 이름만 다름. <b>Buffer</b> = <b>Data</b> Register</div><div class="mn" style="font-size:24px">Нэр нь өөр ч үүрэг нь адил</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">04</span>&nbsp; 전용 vs 범용 <span class="en" style="font-size:24px;font-weight:500">· Special vs General</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">PC·IR은 역할 고정 / <b>범용 레지스터</b>는 데이터·주소 등 여러 용도</div><div class="mn" style="font-size:24px">Тусгай: нэг үүрэгтэй · Ерөнхий: олон зориулалттай</div></div>
+  </main>
+  <footer><div class="handle">#049</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · ARCH</div><div class="meta">06 / 06</div></header>
+  <main class="center" style="gap:30px">
+    <div class="lang" style="font-size:26px">QUIZ · 4지선다</div>
+    <div style="font-size:58px;font-weight:800;line-height:1.3;letter-spacing:-.03em">명령어를 인출할 때,<br><span class="cyan">PC의 값</span>이 가장 먼저<br>복사되는 레지스터는?</div>
+    <div><div class="en">During instruction fetch, which register receives the PC value first?</div><div class="mn">Заавар татах үед PC-ийн утга хамгийн түрүүнд аль регистрт хуулагдах вэ?</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+      <div class="panel" style="padding:34px;border-radius:20px;text-align:center;font-size:46px;font-weight:800">① <span class="mono">IR</span></div>
+      <div class="panel" style="padding:34px;border-radius:20px;text-align:center;font-size:46px;font-weight:800">② <span class="mono">MAR</span></div>
+      <div class="panel" style="padding:34px;border-radius:20px;text-align:center;font-size:46px;font-weight:800">③ <span class="mono">MBR</span></div>
+      <div class="panel" style="padding:34px;border-radius:20px;text-align:center;font-size:46px;font-weight:800">④ <span class="mono">AC</span></div>
+    </div>
+    <div><div style="font-size:30px;font-weight:700">💬 댓글로 정답 남기기 · 정답은 내일 스토리</div><div class="mn" style="margin-top:4px">Answer in the comments · Хариултаа коммент дээр үлдээгээрэй</div></div>
+  </main>
+  <footer><div class="handle">🔖 Save · 저장 · Хадгалах</div>{LOGO}</footer>
+</section>

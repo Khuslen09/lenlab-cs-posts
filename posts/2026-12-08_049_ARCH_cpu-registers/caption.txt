@@ -1,0 +1,29 @@
+🇰🇷 PC, IR, MAR, MBR… 레지스터마다 뭘 저장할까?
+⠀
+레지스터는 CPU 안에 있는 작고 가장 빠른 임시 저장 공간이에요.
+PC는 다음 명령어의 주소, IR은 현재 명령어, MAR은 접근할 메모리 주소, MBR은 읽거나 쓸 내용을 담아요.
+⠀
+👉 이름에 A(Address)가 있는 MAR은 주소, B(Buffer)가 있는 MBR은 내용! 인출은 MAR ← PC부터 시작해요.
+⠀
+⠀
+🇺🇸 PC, IR, MAR, MBR… what does each register hold?
+⠀
+Registers are tiny, fastest temporary storage inside the CPU.
+PC holds the next instruction's address, IR the current instruction, MAR the memory address to access, and MBR the data read or to be written.
+⠀
+👉 MAR = Address, MBR = Buffer for the contents. Every fetch starts with MAR ← PC.
+⠀
+⠀
+🇲🇳 PC, IR, MAR, MBR… регистр бүр юу хадгалдаг вэ?
+⠀
+Регистр бол CPU доторх хамгийн хурдан, жижиг түр санах ой.
+PC дараагийн зааврын хаягийг, IR одоогийн зааврыг, MAR хандах санах ойн хаягийг, MBR унших эсвэл бичих өгөгдлийг хадгална.
+⠀
+👉 MAR = хаяг, MBR = агуулга. Заавар татах үйлдэл MAR ← PC-ээс эхэлнэ.
+⠀
+⠀
+✅ 어제 퀴즈 정답: ④ 4 — 7은 2번, 12는 밀려서 3번, 3은 3번이 차 있어 4번에 들어가요.
+💬 마지막 장 퀴즈 정답은 댓글로! · Answer the quiz in the comments · Хариултаа коммент дээр
+🔖 저장해두고 시험 전에 다시 보기
+⠀
+#CSlenlab #컴공lenlab #개발공부lenlab #ARCHlenlab #Registerlenlab
