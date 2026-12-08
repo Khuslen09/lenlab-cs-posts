@@ -1,0 +1,29 @@
+🇰🇷 서버 한 대로 컴퓨터 여러 대를 만드는 방법은?
+⠀
+가상화는 물리 자원을 논리적으로 나눠 여러 대의 컴퓨터처럼 쓰는 기술이에요.
+하이퍼바이저는 가상 머신(VM)을 만들고 자원을 나눠 주며 관리하는 소프트웨어예요.
+⠀
+👉 Type 1은 하드웨어 위에서 바로, Type 2는 호스트 OS 위에서 실행돼요!
+⠀
+⠀
+🇺🇸 How can one server become many computers?
+⠀
+Virtualization splits physical resources so one machine works like many.
+A hypervisor is the software that creates virtual machines (VMs) and manages their resources.
+⠀
+👉 Type 1 runs directly on the hardware, Type 2 runs on top of a host OS.
+⠀
+⠀
+🇲🇳 Нэг серверээс олон компьютер яаж гаргах вэ?
+⠀
+Виртуалчлал бол физик нөөцийг логикоор хувааж, олон компьютер мэт ашиглах технологи.
+Гипервизор бол виртуал машин (VM) үүсгэж, нөөцийг нь удирддаг програм.
+⠀
+👉 Type 1 нь техник хангамж дээр шууд, Type 2 нь үндсэн OS (host OS) дээр ажилладаг.
+⠀
+⠀
+✅ 어제 퀴즈 정답: ② MAR — 메모리를 읽으려면 먼저 주소를 MAR에 넣어야 해요.
+💬 마지막 장 퀴즈 정답은 댓글로! · Answer the quiz in the comments · Хариултаа коммент дээр
+🔖 저장해두고 시험 전에 다시 보기
+⠀
+#CSlenlab #컴공lenlab #개발공부lenlab #CLOUDlenlab #Hypervisorlenlab

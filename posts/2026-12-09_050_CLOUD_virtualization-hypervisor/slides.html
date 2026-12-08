@@ -1,0 +1,108 @@
+<!-- #050 CLOUD · Virtualization & Hypervisor — body only; build.py wraps it with templates/card-template.html -->
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · CLOUD</div><div class="meta">#050 · 2026.12.09</div></header>
+  <main class="center">
+    <div><div class="lang">EN</div><div style="font-family:JBM;font-weight:700;font-size:60px;line-height:1.15">Virtualization <span class="blue">&amp;</span><br>Hypervisor</div></div>
+    <div><div class="lang">KO</div><div style="font-size:84px;font-weight:800;line-height:1.22;letter-spacing:-.03em">서버 <span class="blue">한 대</span>로<br>컴퓨터 <span class="cyan">여러 대</span>를<br>만드는 방법은?</div></div>
+    <div><div class="lang">MN</div><div style="font-size:40px;line-height:1.4;color:var(--mute)">Виртуалчлал ба гипервизор —<br>нэг серверээс олон компьютер яаж гаргах вэ?</div></div>
+  </main>
+  <footer><div class="handle">01 / 06</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · CLOUD</div><div class="meta">02 / 06</div></header>
+  <main>
+    <div><div style="font-size:60px;font-weight:800;letter-spacing:-.03em">한 줄 정의</div><div class="en" style="margin-top:6px">Definition · Тодорхойлолт</div></div>
+    <div class="panel" style="border-left:6px solid var(--blue)">
+      <div class="mono blue" style="font-size:26px;font-weight:700;letter-spacing:.06em;margin-bottom:12px">VIRTUALIZATION · 가상화 · ВИРТУАЛЧЛАЛ</div>
+      <div style="font-size:36px;line-height:1.5;margin-bottom:12px">물리 자원을 <b class="blue">논리적으로 나눠</b> 여러 대처럼 쓰는 기술</div>
+      <div class="en">Splitting physical resources so one machine works like many.</div>
+      <div class="mn">Физик нөөцийг хувааж, олон компьютер мэт ашиглах арга.</div>
+    </div>
+    <div class="panel" style="border-left:6px solid var(--cyan)">
+      <div class="mono cyan" style="font-size:26px;font-weight:700;letter-spacing:.06em;margin-bottom:12px">HYPERVISOR · 하이퍼바이저 · ГИПЕРВИЗОР</div>
+      <div style="font-size:36px;line-height:1.5;margin-bottom:12px"><b class="cyan">가상 머신(VM)</b>을 만들고 자원을 나눠 주며 관리하는 소프트웨어</div>
+      <div class="en">Software that creates VMs and manages their resources.</div>
+      <div class="mn">Виртуал машин (VM) үүсгэж, нөөцийг нь удирддаг програм.</div>
+    </div>
+    <div style="margin-top:auto">
+      <div style="font-size:34px;font-weight:700">가상화 = <span class="blue">기술</span> · 하이퍼바이저 = 그걸 해내는 <span class="cyan">소프트웨어</span></div>
+      <div class="en" style="margin-top:6px">The technique · The software that does it</div>
+    </div>
+  </main>
+  <footer><div class="handle">#050</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · CLOUD</div><div class="meta">03 / 06</div></header>
+  <main style="gap:24px">
+    <div>
+      <div style="font-size:56px;font-weight:800;letter-spacing:-.03em;line-height:1.25"><span class="blue">건물</span> = 서버 · <span class="cyan">각 세대</span> = VM</div>
+      <div class="en" style="margin-top:8px;font-size:27px">Building = server · Apartments = VMs</div>
+      <div class="mn" style="font-size:26px">Байшин = сервер · Айл бүр = VM</div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:36px">
+      <div style="display:flex;flex-direction:column;gap:12px"><div style="text-align:center"><div class="mono" style="font-size:36px;font-weight:700">Type 1</div><div style="font-size:25px;color:var(--mute)">베어메탈 · Bare-metal</div></div><div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:12px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:12px"><div style="border-radius:16px;padding:15px 12px;text-align:center;background:var(--panel);border:2px solid var(--line)"><div style="font-size:28px;font-weight:700">VM 1</div><div style="font-size:22px;color:var(--mute);margin-top:2px">App<br>Guest OS</div></div><div style="border-radius:16px;padding:15px 12px;text-align:center;background:var(--panel);border:2px solid var(--line)"><div style="font-size:28px;font-weight:700">VM 2</div><div style="font-size:22px;color:var(--mute);margin-top:2px">App<br>Guest OS</div></div></div><div style="border-radius:16px;padding:15px 12px;text-align:center;border:2px solid var(--cyan);background:rgba(0,206,201,.08)"><div style="font-size:28px;font-weight:700"><span class="cyan">하이퍼바이저</span></div><div style="font-size:22px;color:var(--mute);margin-top:2px">Hypervisor · Гипервизор</div></div><div style="border-radius:16px;padding:15px 12px;text-align:center;background:var(--panel);border:2px solid var(--line)"><div style="font-size:28px;font-weight:700">하드웨어</div><div style="font-size:22px;color:var(--mute);margin-top:2px">Hardware · Техник хангамж</div></div></div><div style="text-align:center;font-size:27px;font-weight:700;margin-top:6px">ESXi · Hyper-V · Xen<div class="mn" style="font-size:23px;font-weight:400">서버·클라우드 · Servers, cloud<br>Сервер, клауд</div></div></div>
+      <div style="display:flex;flex-direction:column;gap:12px"><div style="text-align:center"><div class="mono" style="font-size:36px;font-weight:700">Type 2</div><div style="font-size:25px;color:var(--mute)">호스트형 · Hosted</div></div><div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:12px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:12px"><div style="border-radius:16px;padding:15px 12px;text-align:center;background:var(--panel);border:2px solid var(--line)"><div style="font-size:28px;font-weight:700">VM 1</div><div style="font-size:22px;color:var(--mute);margin-top:2px">App<br>Guest OS</div></div><div style="border-radius:16px;padding:15px 12px;text-align:center;background:var(--panel);border:2px solid var(--line)"><div style="font-size:28px;font-weight:700">VM 2</div><div style="font-size:22px;color:var(--mute);margin-top:2px">App<br>Guest OS</div></div></div><div style="border-radius:16px;padding:15px 12px;text-align:center;border:2px solid var(--cyan);background:rgba(0,206,201,.08)"><div style="font-size:28px;font-weight:700"><span class="cyan">하이퍼바이저</span></div><div style="font-size:22px;color:var(--mute);margin-top:2px">Hypervisor · Гипервизор</div></div><div style="border-radius:16px;padding:15px 12px;text-align:center;border:2px solid var(--blue);background:rgba(9,132,227,.10)"><div style="font-size:28px;font-weight:700"><span class="blue">호스트 OS</span></div><div style="font-size:22px;color:var(--mute);margin-top:2px">Host OS · Үндсэн OS</div></div><div style="border-radius:16px;padding:15px 12px;text-align:center;background:var(--panel);border:2px solid var(--line)"><div style="font-size:28px;font-weight:700">하드웨어</div><div style="font-size:22px;color:var(--mute);margin-top:2px">Hardware · Техник хангамж</div></div></div><div style="text-align:center;font-size:27px;font-weight:700;margin-top:6px">VirtualBox · VMware Workstation<div class="mn" style="font-size:23px;font-weight:400">개인 PC 실습 · Personal PCs<br>Хувийн компьютер</div></div></div>
+    </div>
+    <div style="margin-top:auto;font-size:30px;font-weight:700;text-align:center">차이는 하이퍼바이저 아래 <span class="blue">호스트 OS</span>가 있느냐<div class="mn" style="font-size:24px;font-weight:400">Is there a host OS underneath? · Доор нь үндсэн OS бий юу?</div></div>
+  </main>
+  <footer><div class="handle">#050</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · CLOUD</div><div class="meta">04 / 06</div></header>
+  <main>
+    <div><div style="font-size:56px;font-weight:800;letter-spacing:-.03em">VM에 메모리 나눠 주기</div><div class="en" style="margin-top:6px">A tiny hypervisor model in Python · Энгийн загвар</div></div>
+    <div class="panel" style="background:var(--code);padding:28px 34px">
+<pre class="mono" style="font-size:25px;line-height:1.5;color:var(--white)">host_ram = 64   <span style="color:var(--dim)"># GB</span>
+vms = {}
+
+<span class="blue">def</span> create(name, ram):
+    <span class="blue">if</span> sum(vms.values()) + ram &gt; host_ram:
+        <span class="blue">return</span> <span class="cyan">"FAIL"</span>
+    vms[name] = ram
+    <span class="blue">return</span> <span class="cyan">"OK"</span>
+
+print(create(<span class="cyan">"web"</span>, 16), create(<span class="cyan">"db"</span>, 32))  <span style="color:var(--dim)"># OK OK</span>
+print(create(<span class="cyan">"ai"</span>, 32))  <span style="color:var(--dim)"># FAIL</span></pre>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:18px">
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">①</span> 64GB 서버 한 대를 <b>web 16 + db 32</b>로 나눔</div><div class="mn" style="margin-left:40px;font-size:25px">EN: One server, two VMs · MN: Нэг серверт хоёр VM</div></div>
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">②</span> 남은 건 16GB, 그래서 32GB짜리 <b>ai</b>는 실패</div><div class="mn" style="margin-left:40px;font-size:25px">EN: Only 16 GB left · MN: Ердөө 16 GB үлдсэн</div></div>
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">③</span> 실제로는 물리 용량보다 많이 할당하는 <b>오버커밋</b>도 가능</div><div class="mn" style="margin-left:40px;font-size:25px">EN: Real ones can overcommit · MN: Бодит дээр илүү хуваарилж болно</div></div>
+    </div>
+  </main>
+  <footer><div class="handle">#050</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · CLOUD</div><div class="meta">05 / 06</div></header>
+  <main style="gap:20px">
+    <div><div style="font-size:56px;font-weight:800;letter-spacing:-.03em">여기서 꼭 헷갈린다</div><div class="en" style="margin-top:6px">Check points · Анхаарах зүйлс</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">01</span>&nbsp; 호스트 OS vs 게스트 OS <span class="en" style="font-size:24px;font-weight:500">· Host vs Guest</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">호스트 = <b>실제 컴퓨터</b>의 OS / 게스트 = <b class="cyan">VM 안</b>의 OS</div><div class="mn" style="font-size:24px">Host: бодит компьютерын OS · Guest: VM доторх OS</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">02</span>&nbsp; 성능은 보통 Type 1 <span class="en" style="font-size:24px;font-weight:500">· Performance</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">호스트 OS를 거치지 않아 <b>오버헤드가 적음</b></div><div class="mn" style="font-size:24px">Үндсэн OS-оор дамжихгүй тул илүү хурдан</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">03</span>&nbsp; VM마다 OS가 따로 <span class="en" style="font-size:24px;font-weight:500">· Own Guest OS</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">한 서버에서 <b>Windows와 Linux</b>를 동시에 실행 가능</div><div class="mn" style="font-size:24px">Нэг серверт Windows, Linux зэрэг ажиллаж болно</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">04</span>&nbsp; KVM은 몇 타입? <span class="en" style="font-size:24px;font-weight:500">· KVM</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">Linux 커널에 포함된 기능. 자료마다 <b>분류가 다름</b></div><div class="mn" style="font-size:24px">Linux цөмийн хэсэг тул ангилал нь эх сурвалжаас хамаарна</div></div>
+
+  </main>
+  <footer><div class="handle">#050</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · CLOUD</div><div class="meta">06 / 06</div></header>
+  <main class="center" style="gap:30px">
+    <div class="lang" style="font-size:26px">QUIZ · 4지선다</div>
+    <div style="font-size:54px;font-weight:800;line-height:1.3;letter-spacing:-.03em">Windows 노트북에 VirtualBox를<br>설치하고 Linux VM을 실행했다.<br>이때 <span class="cyan">게스트 OS</span>는?</div>
+    <div><div class="en">You run a Linux VM in VirtualBox on a Windows laptop. Which is the guest OS?</div><div class="mn">Windows зөөврийн компьютер дээр VirtualBox-оор Linux VM ажиллуулав. Guest OS аль нь вэ?</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+      <div class="panel" style="padding:30px 20px;border-radius:20px;text-align:center;font-size:40px;font-weight:800">① <span class="mono">Windows</span></div>
+      <div class="panel" style="padding:30px 20px;border-radius:20px;text-align:center;font-size:40px;font-weight:800">② <span class="mono">VirtualBox</span></div>
+      <div class="panel" style="padding:30px 20px;border-radius:20px;text-align:center;font-size:40px;font-weight:800">③ <span class="mono">Linux</span></div>
+      <div class="panel" style="padding:30px 20px;border-radius:20px;text-align:center;font-size:40px;font-weight:800">④ <span class="mono">UEFI</span></div>
+    </div>
+    <div><div style="font-size:30px;font-weight:700">💬 댓글로 정답 남기기 · 정답은 내일 스토리</div><div class="mn" style="margin-top:4px">Answer in the comments · Хариултаа коммент дээр үлдээгээрэй</div></div>
+  </main>
+  <footer><div class="handle">🔖 Save · 저장 · Хадгалах</div>{LOGO}</footer>
+</section>
