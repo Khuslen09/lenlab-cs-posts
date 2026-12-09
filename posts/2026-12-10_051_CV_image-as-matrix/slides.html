@@ -1,0 +1,134 @@
+<!-- #051 CV · Image as a Matrix of Numbers — body only; build.py wraps it with templates/card-template.html -->
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · CV</div><div class="meta">#051 · 2026.12.10</div></header>
+  <main class="center">
+    <div><div class="lang">EN</div><div style="font-family:JBM;font-weight:700;font-size:64px;line-height:1.15">Image <span class="blue">=</span> Matrix of Numbers</div></div>
+    <div><div class="lang">KO</div><div style="font-size:84px;font-weight:800;line-height:1.22;letter-spacing:-.03em">컴퓨터 눈에 <span class="blue">사진</span>은<br>사실 <span class="cyan">숫자 표</span>라고?</div></div>
+    <div><div class="lang">MN</div><div style="font-size:40px;line-height:1.4;color:var(--mute)">Компьютерийн нүдээр зураг бол<br>үнэндээ тоон хүснэгт гэж үү?</div></div>
+  </main>
+  <footer><div class="handle">01 / 06</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · CV</div><div class="meta">02 / 06</div></header>
+  <main>
+    <div><div style="font-size:60px;font-weight:800;letter-spacing:-.03em">한 줄 정의</div><div class="en" style="margin-top:6px">Definition · Тодорхойлолт</div></div>
+    <div class="panel" style="border-left:6px solid var(--blue)">
+      <div class="mono blue" style="font-size:26px;font-weight:700;letter-spacing:.12em;margin-bottom:12px">PIXEL · 픽셀 · ПИКСЕЛ</div>
+      <div style="font-size:36px;line-height:1.5;margin-bottom:12px">이미지를 이루는 가장 작은 점. 밝기·색을 <b class="blue">숫자</b>로 저장</div>
+      <div class="en">The smallest dot of an image, stored as a number.</div>
+      <div class="mn">Зургийн хамгийн жижиг цэг, гэрэлтэлт·өнгийг тоогоор хадгална.</div>
+    </div>
+    <div class="panel" style="border-left:6px solid var(--cyan)">
+      <div class="mono cyan" style="font-size:26px;font-weight:700;letter-spacing:.12em;margin-bottom:12px">CHANNEL · 채널 · СУВАГ</div>
+      <div style="font-size:36px;line-height:1.5;margin-bottom:12px">흑백은 <b>1채널</b>(0~255), 컬러는 <b class="cyan">R·G·B 3채널</b></div>
+      <div class="en">Grayscale has 1 channel, color has 3 (R, G, B).</div>
+      <div class="mn">Хар цагаан нь 1 суваг, өнгөт нь R·G·B 3 сувагтай.</div>
+    </div>
+    <div style="margin-top:auto">
+      <div style="font-size:34px;font-weight:700">흑백 = <span class="blue">2차원 행렬</span> · 컬러 = 3차원 배열</div>
+      <div class="en" style="margin-top:6px">Grayscale = 2D matrix (H×W) · Color = 3D array (H×W×3)</div>
+    </div>
+  </main>
+  <footer><div class="handle">#051</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · CV</div><div class="meta">03 / 06</div></header>
+  <main>
+    <div>
+      <div style="font-size:56px;font-weight:800;letter-spacing:-.03em;line-height:1.25">사람은 <span class="blue">그림</span>, 컴퓨터는 숫자</div>
+      <div class="en" style="margin-top:8px">We see a picture, the computer sees numbers</div>
+      <div class="mn">Хүн зураг харна, компьютер тоо харна</div>
+    </div>
+    <div style="display:flex;align-items:center;justify-content:center;gap:22px">
+      <div style="display:flex;flex-direction:column;align-items:center;gap:12px">
+        <div style="display:grid;grid-template-columns:repeat(6,56px);grid-auto-rows:56px;border:2px solid var(--line)">
+          <div style="background:rgb(0,0,0)"></div><div style="background:rgb(0,0,0)"></div><div style="background:rgb(0,0,0)"></div><div style="background:rgb(0,0,0)"></div><div style="background:rgb(0,0,0)"></div><div style="background:rgb(0,0,0)"></div>
+          <div style="background:rgb(0,0,0)"></div><div style="background:rgb(255,255,255)"></div><div style="background:rgb(0,0,0)"></div><div style="background:rgb(0,0,0)"></div><div style="background:rgb(255,255,255)"></div><div style="background:rgb(0,0,0)"></div>
+          <div style="background:rgb(0,0,0)"></div><div style="background:rgb(255,255,255)"></div><div style="background:rgb(0,0,0)"></div><div style="background:rgb(0,0,0)"></div><div style="background:rgb(255,255,255)"></div><div style="background:rgb(0,0,0)"></div>
+          <div style="background:rgb(0,0,0)"></div><div style="background:rgb(0,0,0)"></div><div style="background:rgb(0,0,0)"></div><div style="background:rgb(0,0,0)"></div><div style="background:rgb(0,0,0)"></div><div style="background:rgb(0,0,0)"></div>
+          <div style="background:rgb(128,128,128)"></div><div style="background:rgb(0,0,0)"></div><div style="background:rgb(0,0,0)"></div><div style="background:rgb(0,0,0)"></div><div style="background:rgb(0,0,0)"></div><div style="background:rgb(128,128,128)"></div>
+          <div style="background:rgb(0,0,0)"></div><div style="background:rgb(128,128,128)"></div><div style="background:rgb(128,128,128)"></div><div style="background:rgb(128,128,128)"></div><div style="background:rgb(128,128,128)"></div><div style="background:rgb(0,0,0)"></div>
+        </div>
+        <div style="font-size:24px;color:var(--mute)">사람 눈 · Human</div>
+      </div>
+      <div class="blue" style="font-size:52px;font-weight:800">→</div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:12px">
+        <div class="panel mono" style="padding:14px;border-radius:16px;display:grid;grid-template-columns:repeat(6,64px);grid-auto-rows:56px;align-items:center;text-align:center;font-size:21px;color:var(--dim)">
+          <div>0</div><div>0</div><div>0</div><div>0</div><div>0</div><div>0</div>
+          <div>0</div><div class="cyan">255</div><div>0</div><div>0</div><div class="cyan">255</div><div>0</div>
+          <div>0</div><div class="cyan">255</div><div>0</div><div>0</div><div class="cyan">255</div><div>0</div>
+          <div>0</div><div>0</div><div>0</div><div>0</div><div>0</div><div>0</div>
+          <div style="color:var(--white)">128</div><div>0</div><div>0</div><div>0</div><div>0</div><div style="color:var(--white)">128</div>
+          <div>0</div><div style="color:var(--white)">128</div><div style="color:var(--white)">128</div><div style="color:var(--white)">128</div><div style="color:var(--white)">128</div><div>0</div>
+        </div>
+        <div style="font-size:24px;color:var(--mute)">컴퓨터 · Computer</div>
+      </div>
+    </div>
+    <div style="font-size:25px;text-align:center;color:var(--mute)">▲ 6×6 흑백 · <b>0 = 검정</b> · <b>255 = 흰색</b> · 0 хар · 255 цагаан</div>
+    <div class="panel" style="padding:24px 30px;display:flex;align-items:center;justify-content:center;gap:16px">
+      <div class="mono" style="font-size:26px;font-weight:700;color:var(--mute);margin-right:6px">COLOR</div>
+      <div class="mono" style="width:120px;height:70px;border-radius:14px;background:rgb(255,0,0);display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:#fff">R 255</div>
+      <div class="mono" style="width:120px;height:70px;border-radius:14px;background:rgb(0,200,0);display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:#000">G 255</div>
+      <div class="mono" style="width:120px;height:70px;border-radius:14px;background:rgb(0,0,255);display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:#fff">B 0</div>
+      <div style="font-size:40px;font-weight:800">=</div>
+      <div style="width:70px;height:70px;border-radius:14px;background:rgb(255,255,0)"></div>
+      <div style="font-size:28px;font-weight:700">노랑</div>
+    </div>
+    <div style="font-size:25px;text-align:center;color:var(--mute)">▲ 컬러 픽셀 = 숫자 <b>3개</b> · Color pixel = 3 numbers · 3 тоо</div>
+  </main>
+  <footer><div class="handle">#051</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · CV</div><div class="meta">04 / 06</div></header>
+  <main>
+    <div><div style="font-size:56px;font-weight:800;letter-spacing:-.03em">NumPy로 보는 이미지</div><div class="en" style="margin-top:6px">An image in NumPy · NumPy дахь зураг</div></div>
+    <div class="panel" style="background:var(--code);padding:32px 38px">
+<pre class="mono" style="font-size:26px;line-height:1.6;color:var(--white)"><span class="blue">import</span> numpy <span class="blue">as</span> np
+img = np.zeros((<span class="cyan">1080</span>, <span class="cyan">1920</span>, <span class="cyan">3</span>), dtype=np.uint8)
+print(img.shape)   <span style="color:var(--dim)"># (1080, 1920, 3)</span>
+print(img.nbytes)  <span style="color:var(--dim)"># 6220800</span>
+
+img[0, 0] = [255, 255, 0]  <span style="color:var(--dim)"># 노랑</span>
+img = 255 - img            <span style="color:var(--dim)"># 색 반전</span>
+print(img[0, 0])   <span style="color:var(--dim)"># [  0   0 255]</span></pre>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">①</span> shape = <b>(높이, 너비, 채널)</b> — 행이 먼저</div><div class="mn" style="margin-left:40px">EN: (height, width, channels) · MN: (өндөр, өргөн, суваг)</div></div>
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">②</span> uint8 한 칸 = 1바이트 → 압축 전 약 <b>6.2MB</b></div><div class="mn" style="margin-left:40px">EN: 1 byte per value, ~6.2 MB raw · MN: Нэг утга = 1 байт</div></div>
+      <div><div style="font-size:31px"><span class="cyan" style="font-weight:700">③</span> 이미지 처리도 결국 <b>행렬 연산</b></div><div class="mn" style="margin-left:40px">EN: Image processing is matrix math · MN: Зураг боловсруулалт = матриц үйлдэл</div></div>
+    </div>
+  </main>
+  <footer><div class="handle">#051</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · CV</div><div class="meta">05 / 06</div></header>
+  <main style="gap:20px">
+    <div><div style="font-size:56px;font-weight:800;letter-spacing:-.03em">여기서 꼭 헷갈린다</div><div class="en" style="margin-top:6px">Check points · Анхаарах зүйлс</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">01</span>&nbsp; 가로×세로 vs 행×열 <span class="en" style="font-size:24px;font-weight:500">· W×H vs Rows</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">1920×1080 사진 → 배열은 <b class="cyan">(1080, 1920, 3)</b></div><div class="mn" style="font-size:24px">Массивт эхлээд өндөр (мөр), дараа нь өргөн</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">02</span>&nbsp; 원점은 왼쪽 위 <span class="en" style="font-size:24px;font-weight:500">· Origin at top-left</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">(0, 0)은 왼쪽 위, 아래로 갈수록 y 증가 → <b>img[y, x]</b></div><div class="mn" style="font-size:24px">Эх цэг зүүн дээд буланд, y доошоо өснө</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">03</span>&nbsp; 숫자가 클수록 밝다 <span class="en" style="font-size:24px;font-weight:500">· 0 = Black</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">8비트 기준 <b>0 = 검정, 255 = 흰색</b> (256단계)</div><div class="mn" style="font-size:24px">8 бит: 0 = хар, 255 = цагаан</div></div>
+    <div class="panel" style="padding:26px 34px"><div style="font-size:31px;font-weight:700"><span class="cyan mono">04</span>&nbsp; RGB vs BGR <span class="en" style="font-size:24px;font-weight:500">· OpenCV order</span></div><div style="font-size:28px;margin-top:8px;color:var(--mute)">OpenCV는 <b>B·G·R 순서</b>로 읽음 → 색이 뒤바뀌어 보일 수 있음</div><div class="mn" style="font-size:24px">OpenCV нь B·G·R дарааллаар уншдаг</div></div>
+  </main>
+  <footer><div class="handle">#051</div>{LOGO}</footer>
+</section>
+
+<section class="slide">
+  <header><div class="tag">LENLAB <span>| CS</span> · CV</div><div class="meta">06 / 06</div></header>
+  <main class="center" style="gap:30px">
+    <div class="lang" style="font-size:26px">QUIZ · 4지선다</div>
+    <div style="font-size:54px;font-weight:800;line-height:1.3;letter-spacing:-.03em">8비트 <span class="cyan">흑백</span> 100×100 이미지,<br>압축 전 크기는?</div>
+    <div><div class="en">An 8-bit grayscale 100×100 image. How big is it, uncompressed?</div><div class="mn">8 битийн хар цагаан 100×100 зураг шахалтгүй хэдэн байт вэ?</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+      <div class="panel" style="padding:30px 20px;border-radius:20px;text-align:center;font-size:40px;font-weight:800">① <span class="mono">100 B</span></div>
+      <div class="panel" style="padding:30px 20px;border-radius:20px;text-align:center;font-size:40px;font-weight:800">② <span class="mono">10,000 B</span></div>
+      <div class="panel" style="padding:30px 20px;border-radius:20px;text-align:center;font-size:40px;font-weight:800">③ <span class="mono">30,000 B</span></div>
+      <div class="panel" style="padding:30px 20px;border-radius:20px;text-align:center;font-size:40px;font-weight:800">④ <span class="mono">80,000 B</span></div>
+    </div>
+    <div><div style="font-size:30px;font-weight:700">💬 댓글로 정답 남기기 · 정답은 내일 스토리</div><div class="mn" style="margin-top:4px">Answer in the comments · Хариултаа коммент дээр үлдээгээрэй</div></div>
+  </main>
+  <footer><div class="handle">🔖 Save · 저장 · Хадгалах</div>{LOGO}</footer>
+</section>

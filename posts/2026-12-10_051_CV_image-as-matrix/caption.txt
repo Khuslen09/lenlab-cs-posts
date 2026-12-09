@@ -1,0 +1,29 @@
+🇰🇷 컴퓨터 눈에 사진은 사실 숫자 표라고?
+⠀
+디지털 이미지는 픽셀이라는 작은 점들이 모인 격자이고, 픽셀마다 밝기나 색이 숫자로 저장돼요.
+흑백은 0~255 숫자 하나(1채널), 컬러는 R·G·B 숫자 세 개(3채널)로 표현해요.
+⠀
+👉 1920×1080 컬러 사진을 배열로 보면 shape는 (1080, 1920, 3) — 높이(행)가 먼저예요!
+⠀
+⠀
+🇺🇸 To a computer, is a photo really just a table of numbers?
+⠀
+A digital image is a grid of tiny dots called pixels, and each pixel stores its brightness or color as numbers.
+Grayscale uses one number from 0 to 255 (1 channel), color uses three numbers: R, G and B (3 channels).
+⠀
+👉 A 1920×1080 color photo becomes an array of shape (1080, 1920, 3) — height (rows) comes first.
+⠀
+⠀
+🇲🇳 Компьютерийн нүдээр зураг бол үнэндээ тоон хүснэгт гэж үү?
+⠀
+Дижитал зураг бол пиксел гэдэг жижиг цэгүүдийн тор бөгөөд пиксел бүр гэрэлтэлт эсвэл өнгөө тоогоор хадгалдаг.
+Хар цагаан зураг 0~255 хүртэлх нэг тоо (1 суваг), өнгөт зураг R·G·B гурван тоо (3 суваг) ашигладаг.
+⠀
+👉 1920×1080 өнгөт зургийг массиваар харвал shape нь (1080, 1920, 3) — өндөр (мөр) эхэлж ирнэ.
+⠀
+⠀
+✅ 어제 퀴즈 정답: ③ Linux — 게스트 OS는 VM 안에서 돌아가는 OS이고, Windows는 호스트 OS예요.
+💬 마지막 장 퀴즈 정답은 댓글로! · Answer the quiz in the comments · Хариултаа коммент дээр
+🔖 저장해두고 시험 전에 다시 보기
+⠀
+#CSlenlab #컴공lenlab #개발공부lenlab #CVlenlab #Pixellenlab
