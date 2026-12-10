@@ -1,0 +1,29 @@
+🇰🇷 가변 vs 불변 객체, b만 바꿨는데 왜 a도 바뀔까?
+⠀
+가변(mutable) 객체는 list·dict·set처럼 만든 뒤에도 그 자리에서 내용을 바꿀 수 있고,
+불변(immutable) 객체는 int·str·tuple처럼 바꾸려 하면 새 객체가 만들어져요.
+⠀
+👉 파이썬 변수는 객체를 가리키는 이름표라서, b = a는 복사가 아니에요! 새 리스트가 필요하면 a.copy()를 쓰세요.
+⠀
+⠀
+🇺🇸 Mutable vs Immutable — why did a change when you only changed b?
+⠀
+Mutable objects like list, dict and set can be changed in place after they are created.
+Immutable objects like int, str and tuple cannot; a change creates a new object.
+⠀
+👉 A Python variable is a name tag for an object, so b = a is not a copy. Use a.copy() when you need a new list.
+⠀
+⠀
+🇲🇳 Өөрчлөгдөх ба өөрчлөгдөшгүй объект — b-г өөрчлөхөд a яагаад өөрчлөгдөв?
+⠀
+list, dict, set зэрэг өөрчлөгдөх (mutable) объектыг үүссэний дараа ч газар дээр нь өөрчилж болно.
+int, str, tuple зэрэг өөрчлөгдөшгүй (immutable) объектыг өөрчилбөл шинэ объект үүснэ.
+⠀
+👉 Python-ы хувьсагч бол объектыг заасан нэрийн шошго тул b = a нь хуулбар биш. Шинэ list хэрэгтэй бол a.copy() ашигла.
+⠀
+⠀
+✅ 어제 퀴즈 정답: ② 10,000 B — 흑백은 1채널이라 픽셀 1개가 1바이트, 100 × 100 × 1 = 10,000 B예요.
+💬 마지막 장 퀴즈 정답은 댓글로! · Answer the quiz in the comments · Хариултаа коммент дээр
+🔖 저장해두고 시험 전에 다시 보기
+⠀
+#CSlenlab #컴공lenlab #개발공부lenlab #PYlenlab #Mutablelenlab
