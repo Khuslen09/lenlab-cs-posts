@@ -1,0 +1,29 @@
+🇰🇷 비밀번호 없이 로그인? SQL 인젝션, 막는 법 알아?
+⠀
+SQL 인젝션은 입력값에 SQL 코드를 끼워 넣어 개발자가 의도하지 않은 쿼리를 실행시키는 공격이에요.
+원인은 사용자 입력을 쿼리 문자열에 그대로 이어붙여서 입력이 코드처럼 실행되는 거예요.
+⠀
+👉 1순위 방어는 Prepared Statement(파라미터 바인딩)! 쿼리 구조를 먼저 고정하고 입력은 값으로만 넘기세요.
+⠀
+⠀
+🇺🇸 Log in without a password? Do you know how to stop SQL injection?
+⠀
+SQL injection slips SQL code into user input so the database runs a query the developer never meant.
+It happens when input is glued straight into the query string and ends up running as code.
+⠀
+👉 The primary defense is prepared statements (parameterized queries): fix the query first and pass input only as values.
+⠀
+⠀
+🇲🇳 Нууц үггүйгээр нэвтрэх үү? SQL injection-оос хэрхэн хамгаалахаа мэдэх үү?
+⠀
+SQL injection бол оролтод SQL код шургуулж, хөгжүүлэгчийн санаагүй query ажиллуулдаг халдлага.
+Хэрэглэгчийн оролтыг query мөрөнд шууд залгахад оролт код болж ажилласнаас үүсдэг.
+⠀
+👉 Үндсэн хамгаалалт бол prepared statement (параметртэй query): query-ийн бүтцийг урьдчилан тогтоож, оролтыг зөвхөн утга болгон дамжуул.
+⠀
+⠀
+✅ 어제 퀴즈 정답: ① [1, 2] — a + [3]은 새 리스트를 만들어 a만 옮기고, b는 원래 리스트를 그대로 가리켜요.
+💬 마지막 장 퀴즈 정답은 댓글로! · Answer the quiz in the comments · Хариултаа коммент дээр
+🔖 저장해두고 시험 전에 다시 보기
+⠀
+#CSlenlab #컴공lenlab #개발공부lenlab #SEClenlab #SQLInjectionlenlab
